@@ -1,8 +1,19 @@
+import { Converter } from "opencc-js";
 import { readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 export const data = JSON.parse(
   readFileSync(new URL("../src/data/elements.json", import.meta.url), "utf8"),
 );
+// Keep valid Taiwanese spellings, transliterations and the rotation unit 周.
+const traditional = Converter({ from: "cn", to: "tw" });
+function isTraditional(text) {
+  const normalized = text
+    .replace(/里巴爾科/g, "Rybalko")
+    .replace(/[台周]/g, "_");
+  return traditional(normalized) === normalized;
+}
+export const SIMPLIFIED =
+  /[后转腾体环杠跃摆撑个这说话们过还时对关开让经种发动无现实样车门问题习脚势续图点]/;
 export function validate(entries) {
   const ids = new Set();
   const nonempty = (s) => typeof s === "string" && s.trim().length > 0;
@@ -17,7 +28,8 @@ export function validate(entries) {
       zhTw,
       aliases,
       abbr,
-      notes,
+      notesZhTw,
+      notesEn,
       cop,
       reviewStatus,
       clips,
@@ -38,8 +50,12 @@ export function validate(entries) {
     check(["element", "drill", "combo"].includes(kind), "kind");
     check(["verified", "draft"].includes(reviewStatus), "status");
     check(
-      [en, zhTw, notes].every(nonempty) &&
-        !/[后转腾体环杠跃摆撑]/.test(JSON.stringify(item)),
+      [en, zhTw, notesZhTw, notesEn].every(nonempty) &&
+        /\p{Script=Han}/u.test(notesZhTw) &&
+        /[a-z]/i.test(notesEn) &&
+        isTraditional(notesZhTw) &&
+        isTraditional(zhTw) &&
+        !SIMPLIFIED.test(JSON.stringify(item)),
       "text",
     );
     check(

@@ -14,12 +14,30 @@ A mobile English vocabulary tutor for Taiwanese MAG and WAG athletes. The static
 
 ## 教練審詞 · Coach contributions
 
-1. Open **教練審詞** and filter drafts by missing clips, translation or CoP review. Every draft currently needs translation review.
-2. Expand the term. Edit the English, Taiwan Traditional Chinese or technical notes. Include a public video URL with start and end seconds or an official CoP reference for any score correction. Keep athlete records and private links out of public issues.
-3. Copy the JSON proposal or open a prefilled GitHub issue and submit it. Draft edits are temporary and disappear when leaving the view. Suggestion fields are for human review.
-4. Maintainers apply reviewed changes to [elements.json](src/data/elements.json). Preserve stable IDs used in learner backups. Keep alternate names in `aliases` and acronyms in `abbr`. Use `BOTH` for shared terms. The eight apparatus are FX, PH, SR, VT, PB, HB, UB and BB.
-5. Verify the term and translation before marking `reviewStatus` as `verified`. Check each CoP code, group, letter and value against the relevant 2025–2028 official publication before changing `cop.source` to `verified`. Initial CoP data is unverified and unsuitable for judging. Use `cop: null` when no data is available.
-6. For each clip, check YouTube title, channel and relevance. Include the 11-character `videoId`, channel, title and `checkedAt` date. Optional integer `startSec` and `endSec` are seconds from video start. Leave `clips: []` until verified.
+1. 在「教練審詞」搜尋並展開詞條，修改中英文名稱、別名、發音與雙語備註。可直接貼上 YouTube 網址（例如含 `?t=25&end=40` 的分享連結），核對後點「確認通過」。
+2. 修改會自動保留在這個瀏覽器，並立即套用到詞庫與練習。點「分享給管理員」將完整訊息傳到 LINE 或 Teams，或點「下載審核檔」後把檔案傳給管理員。分享後仍保留本機修改，可逐筆或全部還原。請勿提供私人影片或學員個資。
+
+### Admin import
+
+On an up-to-date main branch with dependencies installed, run **one** import command. Use the downloaded file or pipe the complete shared message from the macOS clipboard.
+
+```sh
+npm run apply-review -- ~/Downloads/gymnastics-terms-review-YYYY-MM-DD.json
+# Or
+pbpaste | npm run apply-review -- --stdin
+```
+
+The importer merges changed fields by stable ID, keeps alternate videos, reports skipped IDs and validates before writing. New videos need internet access for YouTube oEmbed and thumbnail checks. Review the titles, channels, actual movements, timestamps and translations before publishing. Coach verification is independent of CoP verification. Check scores against the official 2025–2028 publication before marking `cop.source` verified.
+
+```sh
+git diff -- src/data/elements.json
+npm run validate && npm test && npm run build
+git add src/data/elements.json
+git commit -m "Apply coach review"
+git push origin main
+```
+
+After Pages deploys, refresh the dictionary. Changes matching the published values drop out of the unsynced count.
 
 ## Development
 

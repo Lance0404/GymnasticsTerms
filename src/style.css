@@ -360,3 +360,271 @@ pre {
     font-size: 21px;
   }
 }
+/* movement thumbnails */
+.thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  color: white;
+  background: #0f1d2b;
+}
+.card .thumb {
+  margin: -23px -23px 16px;
+  border-radius: 17px 17px 0 0;
+}
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.25s;
+}
+.card:hover .thumb img {
+  transform: scale(1.04);
+}
+.thumb-empty {
+  display: grid;
+  place-items: center;
+}
+.thumb-empty > svg {
+  opacity: 0.92;
+  filter: drop-shadow(0 3px 6px #0004);
+}
+.thumb-play {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #d61f1fd9;
+  box-shadow: 0 4px 14px #0006;
+}
+.thumb-pill,
+.thumb-badge,
+.thumb-diff {
+  position: absolute;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  padding: 5px 8px;
+  border-radius: 999px;
+  background: #0b1620b8;
+  color: white;
+}
+.thumb-pill {
+  top: 8px;
+  left: 8px;
+}
+.thumb-badge {
+  right: 8px;
+  bottom: 8px;
+  max-width: 70%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.thumb-diff {
+  top: 8px;
+  right: 8px;
+  background: #deff83;
+  color: #1f3300;
+  font-size: 13px;
+}
+.notes p {
+  margin: 8px 0;
+  padding: 10px 12px;
+  border-left: 4px solid var(--accent);
+  background: #f2f8f7;
+  border-radius: 8px;
+}
+.notes b {
+  display: block;
+  font-size: 12px;
+  color: var(--accent);
+  margin-bottom: 2px;
+}
+/* coach review */
+.coach-item > summary {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  cursor: pointer;
+}
+.coach-thumb {
+  width: 132px;
+  flex: none;
+}
+.coach-title {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.pill {
+  font-size: 12px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: #eef2f4;
+  color: #506477;
+}
+.pill-ok {
+  background: #d9f5e5;
+  color: #11693a;
+}
+.pill-edit {
+  background: #fff0c2;
+  color: #7a5200;
+}
+.sync-bar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  border-color: #f0c85a;
+}
+.verify {
+  width: 100%;
+  justify-content: center;
+  padding: 13px;
+  margin-top: 14px;
+  font-weight: 700;
+}
+.verify.on {
+  background: #11693a;
+  color: white;
+  border-color: #11693a;
+}
+.saved {
+  color: #11693a;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.clip-preview img {
+  border-radius: 8px;
+}
+.coach-search {
+  flex: 1;
+}
+.admin-tools {
+  opacity: 0.85;
+}
+.admin-tools pre {
+  max-height: 240px;
+  overflow: auto;
+  font-size: 12px;
+}
+.local-badge {
+  display: block;
+  text-align: center;
+  background: #fff0c2;
+  color: #7a5200;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 7px 10px;
+  text-decoration: none;
+}
+@media (max-width: 640px) {
+  .card .thumb {
+    margin: -18px -18px 14px;
+  }
+  .coach-thumb {
+    width: 96px;
+  }
+}
+.coach-item input[type="url"] {
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px;
+  width: 100%;
+}
+.coach-item textarea,
+.coach-item input {
+  margin-top: 5px;
+}
+.coach-item summary::after {
+  content: "＋";
+  margin-left: auto;
+  font-weight: 700;
+  color: var(--accent);
+}
+.coach-item[open] summary::after {
+  content: "−";
+}
+.coach-title .row {
+  margin: 0;
+  gap: 4px;
+}
+.coach-thumb {
+  width: 216px;
+}
+.coach-thumb .thumb {
+  border-radius: 10px;
+}
+.coach-thumb .thumb-play {
+  width: 36px;
+  height: 36px;
+}
+.coach-thumb .thumb-play svg {
+  width: 18px;
+}
+.coach-thumb .thumb-empty > svg {
+  width: 44px;
+  height: 44px;
+}
+.sync-bar .row {
+  margin: 10px 0 0;
+}
+.sync-bar small,
+.verify small {
+  color: inherit;
+}
+.sync-bar {
+  padding: 14px;
+}
+@media (max-width: 640px) {
+  .coach-item summary {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .coach-thumb {
+    width: 100%;
+  }
+  .coach-title {
+    flex: 1;
+  }
+  .sync-bar {
+    padding: 9px;
+  }
+  .sync-bar .row {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 5px;
+  }
+  .sync-bar button {
+    flex-direction: column;
+    font-size: 12px;
+    padding: 6px 3px;
+    gap: 2px;
+  }
+  .sync-bar small {
+    font-size: 10px;
+  }
+  .sync-bar .pill {
+    font-size: 11px;
+  }
+  .sync-bar svg {
+    display: none;
+  }
+  .coach-search {
+    flex-basis: 100%;
+  }
+}
+@media (max-height: 500px) {
+  .sync-bar {
+    position: static;
+  }
+}

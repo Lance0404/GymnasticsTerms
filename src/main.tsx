@@ -16,6 +16,8 @@ import { FilterBar, Meta, Settings, Speak, Speed, useText } from "./shared";
 import { Cards, Quiz } from "./Practice";
 import { Player } from "./Player";
 import { Coach } from "./Coach";
+import { Thumb } from "./Thumb";
+import { useEdits } from "./review";
 import "./style.css";
 const pages = [
   ["browse", "動作詞庫", "Dictionary", BookOpen],
@@ -58,6 +60,7 @@ function Browse({ f, set }: { f: Filters; set: (v: Filters) => void }) {
       <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
         {list.map((x) => (
           <article className="card" key={x.id}>
+            <Thumb term={x} />
             <Meta term={x} />
             <a href={"#/term/" + x.id}>
               <h2>{x.en}</h2>
@@ -122,7 +125,16 @@ function Detail({ x }: { x: Term }) {
             </p>
           )}
           <h3>{t("技術筆記", "Technical notes")}</h3>
-          <p>{x.notes}</p>
+          <div className="notes">
+            <p lang="zh-Hant">
+              <b>中文說明</b>
+              {x.notesZhTw}
+            </p>
+            <p lang="en">
+              <b>English Notes</b>
+              {x.notesEn}
+            </p>
+          </div>
           {c && (
             <div className={c.source === "verified" ? "" : "warn"}>
               <b>
@@ -158,6 +170,8 @@ function Detail({ x }: { x: Term }) {
   );
 }
 function App() {
+  const edits = useEdits(),
+    edited = Object.keys(edits).length;
   const [hash, go] = useState(location.hash),
     [lang, set] = useState(0),
     [speed, rate] = useState(1),
@@ -216,6 +230,11 @@ function App() {
           </button>
         </div>
       </header>
+      {edited > 0 && path !== "coach" && (
+        <a className="local-badge" href="#/coach">
+          本機暫存 {edited} 筆修改 / {edited} unsynced edits on this device
+        </a>
+      )}
       <main className="wrap">
         {page[0] !== "browse" && <h1>{lang ? page[2] : page[1]}</h1>}
         {term ? (

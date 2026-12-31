@@ -121,7 +121,8 @@ export function Cards() {
                       : x.en}
                 </h2>
                 {!mode && <Speak term={x} />}
-                <p>{x.notes}</p>
+                <p>{x.notesZhTw}</p>
+                <p>{x.notesEn}</p>
                 <div className="row justify-center">
                   <button onClick={() => score(false)}>
                     {t("再練一次 · 10 分鐘", "Again · 10 min")}

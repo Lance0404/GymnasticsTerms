@@ -6,12 +6,19 @@
     "kind": "element",
     "en": "Back handspring",
     "zhTw": "後手翻",
-    "notes": "Backward flight through inverted hand support to the feet.",
+    "notesZhTw": "身體向後騰空，雙手撐地經過倒立位置後，雙腳落地。",
+    "notesEn": "Backward flight through inverted hand support to the feet.",
     "aliases": ["Flic-flac", "Back flip-flop"],
     "abbr": ["BHS"],
     "cop": null,
     "reviewStatus": "draft",
     "clips": [
+      {
+        "videoId": "qkd-IrDMyj8",
+        "title": "#GymnasticsHowTo: The Back Handspring",
+        "channel": "Shannon Miller",
+        "checkedAt": "2026-12-31"
+      },
       {
         "videoId": "mPjuSkeDkyw",
         "title": "Back Handsprings for Beginner Gymnasts : Beginning Gymnastics",
@@ -34,7 +41,8 @@
     "kind": "combo",
     "en": "Back handspring to layout step-out",
     "zhTw": "後手翻接直體後空翻分腿落木",
-    "notes": "A flight series ending with one foot landing before the other.",
+    "notesZhTw": "連續的騰空動作，最後以單腳先落木、另一腳隨後落下結束。",
+    "notesEn": "A flight series ending with one foot landing before the other.",
     "aliases": ["Back handspring + layout step out"],
     "abbr": ["BHS + LOSO", "BHS", "LOSO"],
     "cop": {
@@ -63,7 +71,8 @@
     "kind": "element",
     "en": "Cartwheel",
     "zhTw": "側手翻",
-    "notes": "The hands and feet contact the floor one at a time in a sideways rotation.",
+    "notesZhTw": "雙手與雙腳依序觸地，身體以側向方式翻轉。",
+    "notesEn": "The hands and feet contact the floor one at a time in a sideways rotation.",
     "aliases": [],
     "abbr": [],
     "cop": null,
@@ -91,7 +100,8 @@
     "kind": "element",
     "en": "Iron cross",
     "zhTw": "十字支撐靜止",
-    "notes": "The arms extend sideways at shoulder height while the body stays upright.",
+    "notesZhTw": "雙臂向兩側伸直至肩膀高度，身體保持直立靜止。",
+    "notesEn": "The arms extend sideways at shoulder height while the body stays upright.",
     "aliases": ["Iron cross hold", "Cross"],
     "abbr": [],
     "cop": {
@@ -127,12 +137,19 @@
     "kind": "combo",
     "en": "Magyar to Sivado",
     "zhTw": "馬札爾前移接西瓦多後移",
-    "notes": "A forward travel followed by a backward travel.",
+    "notesZhTw": "先做向前移位，再接向後移位。",
+    "notesEn": "A forward travel followed by a backward travel.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
     "clips": [
+      {
+        "videoId": "MLrIQDYzXdQ",
+        "title": "Gymnastics Explained - Magyar and Sivado",
+        "channel": "British Gymnastics",
+        "checkedAt": "2026-12-31"
+      },
       {
         "videoId": "8ExKYQLCJk4",
         "title": "Magyar and Sivado Drills & Exercises | Pommel Horse | Gymnastics",
@@ -148,7 +165,8 @@
     "kind": "element",
     "en": "Magyar travel",
     "zhTw": "馬札爾前移位",
-    "notes": "Forward travel from one end of the horse to the other.",
+    "notesZhTw": "以全旋方式由馬的一端向前移位到另一端。",
+    "notesEn": "Forward travel from one end of the horse to the other.",
     "aliases": ["Magyar"],
     "abbr": [],
     "cop": {
@@ -177,7 +195,8 @@
     "kind": "element",
     "en": "Pak salto",
     "zhTw": "帕克後空翻換低槓",
-    "notes": "A backward flight from the high bar to the low bar.",
+    "notesZhTw": "由高槓向後翻身騰空，換到低槓抓槓。",
+    "notesEn": "A backward flight from the high bar to the low bar.",
     "aliases": ["Pak"],
     "abbr": [],
     "cop": {
@@ -212,7 +231,8 @@
     "kind": "combo",
     "en": "Round-off to back handspring",
     "zhTw": "踺子接後手翻",
-    "notes": "A turning entry connected directly to a backward handspring.",
+    "notesZhTw": "踺子落地時雙腳併攏，借反彈直接接後手翻。",
+    "notesEn": "A turning entry connected directly to a backward handspring.",
     "aliases": [],
     "abbr": ["RO + BHS"],
     "cop": null,
@@ -233,7 +253,8 @@
     "kind": "element",
     "en": "Tippelt",
     "zhTw": "提佩爾特分腿上成倒立",
-    "notes": "A long swing leads to a straddled rise above the rails.",
+    "notesZhTw": "以大幅度擺動帶動身體，分腿上升至槓面上方。",
+    "notesEn": "A long swing leads to a straddled rise above the rails.",
     "aliases": [],
     "abbr": [],
     "cop": {
@@ -262,7 +283,8 @@
     "kind": "element",
     "en": "Tkatchev",
     "zhTw": "特卡切夫分腿騰越再抓槓",
-    "notes": "The gymnast releases and travels backward over the bar to catch it again.",
+    "notesZhTw": "身體反向騰空越過單槓，再次抓槓回到懸垂。",
+    "notesEn": "The gymnast releases into counter-flight over the bar and catches it again in hang.",
     "aliases": ["Tkachev", "Reverse hecht"],
     "abbr": [],
     "cop": {
@@ -292,7 +314,8 @@
     "kind": "element",
     "en": "Tkatchev",
     "zhTw": "特卡切夫騰越再抓高槓",
-    "notes": "A counter-flight over the high bar and back to hang.",
+    "notesZhTw": "身體越過高槓做反向騰空，再回到懸垂。",
+    "notesEn": "A counter-flight over the high bar and back to hang.",
     "aliases": ["Tkachev", "Reverse hecht"],
     "abbr": [],
     "cop": {
@@ -322,7 +345,8 @@
     "kind": "element",
     "en": "Yurchenko full",
     "zhTw": "尤爾琴科轉體 360°",
-    "notes": "A round-off entry and back handspring onto the table followed by a full-twisting back layout.",
+    "notesZhTw": "踺子進入，後手翻上跳馬台，接直體後空翻轉體 360°。",
+    "notesEn": "A round-off entry and back handspring onto the table followed by a full-twisting back layout.",
     "aliases": ["Yurchenko full twist"],
     "abbr": ["YF"],
     "cop": {
@@ -358,12 +382,20 @@
     "kind": "drill",
     "en": "Assisted iron cross hold",
     "zhTw": "輔助十字支撐練習",
-    "notes": "An assisted version of the horizontal arm hold.",
+    "notesZhTw": "在輔助下練習雙臂水平支撐的姿勢。",
+    "notesEn": "An assisted version of the horizontal arm hold.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "rdHHquyMYZs",
+        "title": "Rings, Iron Cross with Rubberbanditz assist",
+        "channel": "UpYourFitness",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "fx-back-layout",
@@ -372,12 +404,20 @@
     "kind": "element",
     "en": "Back layout",
     "zhTw": "直體後空翻",
-    "notes": "The body remains stretched during the backward salto.",
+    "notesZhTw": "後空翻過程中，身體全程保持伸直。",
+    "notesEn": "The body remains stretched during the backward salto.",
     "aliases": ["Back straight"],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "DSckWbWDKWA",
+        "title": "Back Layout on Floor #gymnastics #acrobatics #tumbling",
+        "channel": "Eureka Gymnastics Club",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "fx-back-layout-with-two-and-a-half-twists",
@@ -386,7 +426,8 @@
     "kind": "element",
     "en": "Back layout with two and a half twists",
     "zhTw": "直體後空翻轉體 900°",
-    "notes": "Two full twists and a half twist in one backward salto.",
+    "notesZhTw": "一次後空翻中完成兩周半的轉體。",
+    "notesEn": "Two full twists and a half twist in one backward salto.",
     "aliases": ["2.5 twist salto backward"],
     "abbr": [],
     "cop": {
@@ -398,7 +439,15 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "w3ZJcQV48mU",
+        "title": "Natasha Zaborski Working on Twisting!  2.5 Twist on Floor",
+        "channel": "Natasha Zaborski",
+        "checkedAt": "2026-12-31",
+        "athlete": "Natasha Zaborski"
+      }
+    ],
     "sourceId": "33333333-bbbb-bbbb-bbbb-bbbbbbbbbbbb"
   },
   {
@@ -408,12 +457,20 @@
     "kind": "element",
     "en": "Back tuck",
     "zhTw": "團身後空翻",
-    "notes": "A backward salto with bent hips and knees.",
+    "notesZhTw": "向後翻身時，髖與膝關節彎曲，身體團緊。",
+    "notesEn": "A backward salto with bent hips and knees.",
     "aliases": ["Tucked back salto"],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "6kQga3qIIqE",
+        "title": "Standing back tuck!",
+        "channel": "Megan Chester",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "pb-backward-giant-swing",
@@ -422,7 +479,8 @@
     "kind": "element",
     "en": "Backward giant swing",
     "zhTw": "向後大迴環",
-    "notes": "A complete backward circle around the rails.",
+    "notesZhTw": "身體由倒立向後繞雙槓大迴環一圈，回到倒立。",
+    "notesEn": "A complete backward circle around the rails.",
     "aliases": ["Giant swing backward"],
     "abbr": [],
     "cop": {
@@ -444,7 +502,8 @@
     "kind": "element",
     "en": "Backward scissor with half turn",
     "zhTw": "單腿後擺越轉體 180°",
-    "notes": "A half turn changes the facing direction.",
+    "notesZhTw": "單腿後擺越時加上 180° 轉體，改變面向。",
+    "notesEn": "A half turn changes the facing direction.",
     "aliases": [],
     "abbr": [],
     "cop": {
@@ -466,7 +525,8 @@
     "kind": "element",
     "en": "Basket to handstand",
     "zhTw": "屈體穿槓上成倒立",
-    "notes": "The hips fold under the bars before the rise to vertical.",
+    "notesZhTw": "髖部屈曲穿過雙槓下方，再上升至垂直倒立。",
+    "notesEn": "The hips fold under the bars before the rise to vertical.",
     "aliases": ["Peach to handstand"],
     "abbr": [],
     "cop": {
@@ -478,7 +538,14 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "Ne2cqZzXWcI",
+        "title": "How to learn Peach Basket  to HS : Level 1 to Level 5【Gymnastics training idea】",
+        "channel": "Shun Gym",
+        "checkedAt": "2026-12-31"
+      }
+    ],
     "sourceId": "88888888-3333-3333-3333-333333333332"
   },
   {
@@ -488,7 +555,8 @@
     "kind": "element",
     "en": "Cast to handstand",
     "zhTw": "前擺上成倒立",
-    "notes": "A swing rises to vertical support on both rails.",
+    "notesZhTw": "藉由擺動上升至雙槓上的垂直倒立支撐。",
+    "notesEn": "A swing rises to vertical support on both rails.",
     "aliases": [],
     "abbr": [],
     "cop": {
@@ -510,12 +578,20 @@
     "kind": "drill",
     "en": "Cast to handstand drill",
     "zhTw": "擺起倒立練習",
-    "notes": "Practice of the rise from support toward vertical.",
+    "notesZhTw": "練習由支撐姿勢擺起，接近垂直倒立的動作。",
+    "notesEn": "Practice of the rise from support toward vertical.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "NrVhnMiYg7w",
+        "title": "#GymnasticsHowTo: Cast-to-Handstand",
+        "channel": "Shannon Miller",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "fx-double-back-pike",
@@ -524,7 +600,8 @@
     "kind": "element",
     "en": "Double back pike",
     "zhTw": "屈體後空翻兩周",
-    "notes": "Two backward rotations with straight legs folded at the hips.",
+    "notesZhTw": "向後翻兩周，雙腿伸直，髖部彎曲。",
+    "notesEn": "Two backward rotations with straight legs folded at the hips.",
     "aliases": ["Double pike salto"],
     "abbr": [],
     "cop": {
@@ -536,7 +613,15 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "NUD1m6S68z0",
+        "title": "Floor Tumbling - Double Back, Double Pike, Full-In Drill",
+        "channel": "Chloe Seaga 2023",
+        "checkedAt": "2026-12-31",
+        "athlete": "Chloe Seaga"
+      }
+    ],
     "sourceId": "33333333-dddd-dddd-dddd-dddddddddddd"
   },
   {
@@ -546,7 +631,8 @@
     "kind": "element",
     "en": "Double back tuck",
     "zhTw": "團身後空翻兩周",
-    "notes": "Two backward rotations with the knees drawn in.",
+    "notesZhTw": "向後翻兩周，膝蓋收緊貼近胸前。",
+    "notesEn": "Two backward rotations with the knees drawn in.",
     "aliases": ["Double tuck salto"],
     "abbr": [],
     "cop": {
@@ -558,7 +644,15 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "LU_0VXMLPUA",
+        "title": "Floor passes! (1.5 front pike, double pike, double tuck)",
+        "channel": "Leah Gross",
+        "checkedAt": "2026-12-31",
+        "athlete": "Leah Gross"
+      }
+    ],
     "sourceId": "33333333-cccc-cccc-cccc-cccccccccccc"
   },
   {
@@ -568,7 +662,8 @@
     "kind": "element",
     "en": "Double layout dismount",
     "zhTw": "直體後空翻兩周下",
-    "notes": "Two backward rotations in a straight position off the high bar.",
+    "notesZhTw": "從高槓離槓，以直體姿勢向後翻兩周下法。",
+    "notesEn": "Two backward rotations in a straight position off the high bar.",
     "aliases": [],
     "abbr": ["DLO"],
     "cop": {
@@ -580,7 +675,14 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "xiWJSWZUoaI",
+        "title": "Uneven bars “Double Layout Dismount”who is the best??",
+        "channel": "GymnasticVisions",
+        "checkedAt": "2026-12-31"
+      }
+    ],
     "sourceId": "11111111-eeee-eeee-eeee-eeeeeeeeeeee"
   },
   {
@@ -590,7 +692,8 @@
     "kind": "element",
     "en": "Double pike dismount",
     "zhTw": "屈體後空翻兩周下",
-    "notes": "Two backward rotations with straight knees and bent hips.",
+    "notesZhTw": "向後翻兩周，雙腿伸直、髖部彎曲的下法。",
+    "notesEn": "Two backward rotations with straight knees and bent hips.",
     "aliases": [],
     "abbr": [],
     "cop": {
@@ -602,7 +705,15 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "7GdOBNY4OnQ",
+        "title": "Gymnasts View: Dan Graham (Premier Gymnastics) Double Pike Dismount on P Bars",
+        "channel": "Region 5 Gymnastics Insider",
+        "checkedAt": "2026-12-31",
+        "athlete": "Dan Graham"
+      }
+    ],
     "sourceId": "88888888-4444-4444-4444-444444444441"
   },
   {
@@ -612,7 +723,8 @@
     "kind": "element",
     "en": "Double tuck dismount",
     "zhTw": "團身後空翻兩周下",
-    "notes": "Two tucked backward rotations off the beam.",
+    "notesZhTw": "從平衡木上以團身向後翻兩周下法。",
+    "notesEn": "Two tucked backward rotations off the beam.",
     "aliases": [],
     "abbr": [],
     "cop": {
@@ -624,7 +736,14 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "F6vCtvoDnxg",
+        "title": "Brooke Double Back Tuck Beam Dismount Practice",
+        "channel": "Tennessee Elite Gymnastics",
+        "checkedAt": "2026-12-31"
+      }
+    ],
     "sourceId": "22222222-dddd-dddd-dddd-dddddddddddd"
   },
   {
@@ -634,7 +753,8 @@
     "kind": "combo",
     "en": "Double turn to leap",
     "zhTw": "立轉 720° 接跳步",
-    "notes": "Two turns on one foot followed by a leap.",
+    "notesZhTw": "單足連續轉兩圈後，接著做跳步。",
+    "notesEn": "Two turns on one foot followed by a leap.",
     "aliases": [],
     "abbr": [],
     "cop": null,
@@ -648,12 +768,27 @@
     "kind": "element",
     "en": "Dragulescu",
     "zhTw": "德拉古列斯庫前手翻接團身前空翻兩周轉體 180°",
-    "notes": "A handspring entry with a double front tuck and half turn.",
+    "notesZhTw": "前手翻進入，接團身前空翻兩周並轉體 180°。",
+    "notesEn": "A handspring entry with a double front tuck and half turn.",
     "aliases": ["Drăgulescu"],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "W0vmJfCzcv4",
+        "title": "DRAGULESCU Marian (ROU) - 2015 Artistic Worlds - Qualifications Vault 1",
+        "channel": "World Gymnastics Channel",
+        "checkedAt": "2026-12-31",
+        "athlete": "Marian Drăgulescu"
+      },
+      {
+        "videoId": "IkxdWnup500",
+        "title": "STUCK Dragulescu Vaults Compilation",
+        "channel": "GymnasticFan",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "hb-endo-with-full-pirouette",
@@ -662,7 +797,8 @@
     "kind": "element",
     "en": "Endo with full pirouette",
     "zhTw": "分腿近槓前迴環轉體 360°",
-    "notes": "A forward straddle circle with one full turn.",
+    "notesZhTw": "分腿向前迴環並完成一次 360° 轉體。",
+    "notesEn": "A forward straddle circle with one full turn.",
     "aliases": ["Endo full"],
     "abbr": [],
     "cop": {
@@ -684,12 +820,20 @@
     "kind": "element",
     "en": "Flair to handstand",
     "zhTw": "托馬斯全旋起倒立",
-    "notes": "A straddled circle rises into a handstand.",
+    "notesZhTw": "分腿全旋動作，最後上升到手倒立。",
+    "notesEn": "A straddled circle rises into a handstand.",
     "aliases": ["Flare to handstand"],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "G9Ob7HgUlaQ",
+        "title": "Flair To Handstand On Floor Exercise- Gymnastics",
+        "channel": "Shibro",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "hb-forward-giant-with-full-turn",
@@ -698,7 +842,8 @@
     "kind": "element",
     "en": "Forward giant with full turn",
     "zhTw": "向前大迴環轉體 360°",
-    "notes": "The gymnast turns around the long axis during a forward circle.",
+    "notesZhTw": "向前大迴環時，身體沿縱軸轉體 360°。",
+    "notesEn": "A full turn around the long axis accompanies the forward giant swing.",
     "aliases": [],
     "abbr": [],
     "cop": {
@@ -720,12 +865,20 @@
     "kind": "element",
     "en": "Forward roll",
     "zhTw": "前滾翻",
-    "notes": "A forward rotation along the floor over the rounded back.",
+    "notesZhTw": "背部呈圓弧，身體沿背部向前滾動。",
+    "notesEn": "A forward rotation along the floor over the rounded back.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "TSsCIEs17D8",
+        "title": "How to Forward Roll | Gymnastics Tutorial",
+        "channel": "CBBC",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "ph-forward-scissor-with-travel",
@@ -734,7 +887,8 @@
     "kind": "element",
     "en": "Forward scissor with travel",
     "zhTw": "單腿前擺越移位",
-    "notes": "Travel means changing position along the horse.",
+    "notesZhTw": "單腿前擺越並沿馬的長度方向移動位置。",
+    "notesEn": "Travel means changing position along the horse.",
     "aliases": ["Scissor forward with travel"],
     "abbr": [],
     "cop": {
@@ -756,12 +910,20 @@
     "kind": "element",
     "en": "Front handspring",
     "zhTw": "前手翻",
-    "notes": "Forward flight through hand support to the feet.",
+    "notesZhTw": "身體向前騰空，雙手撐地後雙腳落地。",
+    "notesEn": "Forward flight through hand support to the feet.",
     "aliases": [],
     "abbr": ["FHS"],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "gvMJWHmhbPU",
+        "title": "Gymnastics on Floor: Overview of the training on the front handspring - GymneoTV",
+        "channel": "Gymneo TV",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "fx-front-handspring-to-front-layout",
@@ -770,12 +932,20 @@
     "kind": "combo",
     "en": "Front handspring to front layout",
     "zhTw": "前手翻接直體前空翻",
-    "notes": "The second skill is a stretched forward salto.",
+    "notesZhTw": "前手翻落地後立即反彈，接直體前空翻。",
+    "notesEn": "The gymnast rebounds from a front handspring into a straight front salto.",
     "aliases": [],
     "abbr": ["FHS + FLO"],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "oT8CIJU2vNQ",
+        "title": "Front Handspring Two Front Layouts",
+        "channel": "Back Handspring Academy",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "fx-front-layout-to-front-full",
@@ -784,12 +954,21 @@
     "kind": "combo",
     "en": "Front layout to front full",
     "zhTw": "直體前空翻接直體前空翻轉體 360°",
-    "notes": "The second forward salto adds one twist.",
+    "notesZhTw": "第二個前空翻增加一周轉體。",
+    "notesEn": "The second forward salto adds one twist.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "iQwshyc4cgY",
+        "title": "front layout front full on floor",
+        "channel": "Matis Rains",
+        "checkedAt": "2026-12-31",
+        "athlete": "Matis Rains"
+      }
+    ]
   },
   {
     "id": "fx-front-pike",
@@ -798,12 +977,20 @@
     "kind": "element",
     "en": "Front pike",
     "zhTw": "屈體前空翻",
-    "notes": "A forward salto with bent hips and straight knees.",
+    "notesZhTw": "向前空翻時髖部彎曲、膝蓋伸直。",
+    "notesEn": "A forward salto with bent hips and straight knees.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "O-1f9QXsEgk",
+        "title": "Gymnastics Tumbling Tips How to Flip Front Tuck and Front Pike Lessons from Paul Hamm",
+        "channel": "SportVideos",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "bb-full-turn-on-one-foot",
@@ -812,7 +999,8 @@
     "kind": "element",
     "en": "Full turn on one foot",
     "zhTw": "單足立轉 360°",
-    "notes": "One complete rotation on a single supporting foot.",
+    "notesZhTw": "以單腳支撐完整旋轉一圈。",
+    "notesEn": "One complete rotation on a single supporting foot.",
     "aliases": ["Full turn"],
     "abbr": [],
     "cop": {
@@ -824,7 +1012,14 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "Nl36XsYN6IQ",
+        "title": "Full Turn on Beam - Tammy Biggs",
+        "channel": "thegymnasticminute",
+        "checkedAt": "2026-12-31"
+      }
+    ],
     "sourceId": "22222222-bbbb-bbbb-bbbb-bbbbbbbbbbbb"
   },
   {
@@ -834,7 +1029,8 @@
     "kind": "element",
     "en": "Full-twisting double layout dismount",
     "zhTw": "直體後空翻兩周轉體 360° 下",
-    "notes": "Two backward rotations with one twist in a stretched position.",
+    "notesZhTw": "以伸直身體向後翻兩周，並加上一周轉體的下法。",
+    "notesEn": "Two backward rotations with one twist in a stretched position.",
     "aliases": ["Double layout with full twist dismount"],
     "abbr": ["FTDLO"],
     "cop": {
@@ -846,7 +1042,14 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "xYZft4QfcOs",
+        "title": "Rings Full Twisting Double Backward Salto Layout Dismount Gymnastics Video",
+        "channel": "Code of Points",
+        "checkedAt": "2026-12-31"
+      }
+    ],
     "sourceId": "77777777-4444-4444-4444-444444444441"
   },
   {
@@ -856,7 +1059,8 @@
     "kind": "element",
     "en": "Full-twisting double layout dismount",
     "zhTw": "直體後空翻兩周轉體 360° 下",
-    "notes": "A release from high bar into two straight backward saltos with one twist.",
+    "notesZhTw": "由單槓放槓，做兩周直體後空翻加一周轉體。",
+    "notesEn": "A release from high bar into two straight backward saltos with one twist.",
     "aliases": [],
     "abbr": ["FTDLO"],
     "cop": {
@@ -868,7 +1072,15 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "LL01VWTz4_U",
+        "title": "Full Twisting Double Layout Dismount (High Bar)",
+        "channel": "Taylor Styer",
+        "checkedAt": "2026-12-31",
+        "athlete": "Taylor Styer"
+      }
+    ],
     "sourceId": "99999999-4444-4444-4444-444444444441"
   },
   {
@@ -878,12 +1090,20 @@
     "kind": "combo",
     "en": "Giant to flyaway",
     "zhTw": "大迴環接後空翻下",
-    "notes": "A complete circle leads into a release dismount.",
+    "notesZhTw": "完整大迴環後接放槓的後空翻下法。",
+    "notesEn": "A complete circle leads into a release dismount.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "xen2xF_Y-Cs",
+        "title": "Parker - Clear Hip to Giant Flyaway",
+        "channel": "Coach Brandon Moore",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "ub-glide-kip",
@@ -892,12 +1112,20 @@
     "kind": "element",
     "en": "Glide kip",
     "zhTw": "滑擺屈伸上",
-    "notes": "A glide from hang leads to front support.",
+    "notesZhTw": "由懸垂滑擺後接屈伸上，成為前支撐。",
+    "notesEn": "A glide from hang leads to front support.",
     "aliases": ["Kip"],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "NVKa-sE6pXM",
+        "title": "Gymnastics Bars Tips and Techniques - The Glide Kip Part 1 - Coach Mary Lee Tracy",
+        "channel": "Gymnastics Tips",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "vt-handspring-onto-stacked-mats",
@@ -906,12 +1134,20 @@
     "kind": "drill",
     "en": "Handspring onto stacked mats",
     "zhTw": "前手翻上疊墊練習",
-    "notes": "The mats provide a raised landing surface.",
+    "notesZhTw": "疊墊提供較高的落地平面，用於練習。",
+    "notesEn": "The mats provide a raised landing surface.",
     "aliases": ["Handspring drill onto resi"],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "sQkbvtLp6ZA",
+        "title": "Vault: Front Handspring, Handstand Flat Back onto Mat (Tumble Trak)",
+        "channel": "rainbowgymnastics1",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "vt-handspring-vault",
@@ -920,12 +1156,26 @@
     "kind": "element",
     "en": "Handspring vault",
     "zhTw": "前手翻跳馬",
-    "notes": "The gymnast passes forward through hand support on the table.",
+    "notesZhTw": "雙手撐跳馬臺後推離，身體向前翻轉，雙腳落地。",
+    "notesEn": "The gymnast passes forward through hand support on the table.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "eblCcSHEgAs",
+        "title": "First Place Level 5 Front Handspring Vault",
+        "channel": "Flight Athletic Academy",
+        "checkedAt": "2026-12-31"
+      },
+      {
+        "videoId": "WSE1yIVKNyo",
+        "title": "#GymnasticsHowTo: Front Handspring Vault",
+        "channel": "Shannon Miller",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "fx-handstand",
@@ -934,12 +1184,20 @@
     "kind": "element",
     "en": "Handstand",
     "zhTw": "手倒立",
-    "notes": "The body balances upside down on the hands.",
+    "notesZhTw": "身體倒立，以雙手保持平衡。",
+    "notesEn": "The body balances upside down on the hands.",
     "aliases": [],
     "abbr": ["HS"],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "75l2rjzBPLw",
+        "title": "How to Handstand | Gymnastics Tutorial | CBBC",
+        "channel": "CBBC",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "pb-handstand-hold",
@@ -948,12 +1206,20 @@
     "kind": "drill",
     "en": "Handstand hold",
     "zhTw": "雙槓倒立靜止練習",
-    "notes": "A static inverted balance on two rails.",
+    "notesZhTw": "在雙槓上靜止倒立保持平衡。",
+    "notesEn": "A static inverted balance on two rails.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "6vqSS7e9_g4",
+        "title": "How to Handstand on Parallettes/Parallel Bars - 4 AMAZING Tips (2020)",
+        "channel": "Ashton Fitness",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "bb-handstand-hold-on-beam",
@@ -962,12 +1228,20 @@
     "kind": "drill",
     "en": "Handstand hold on beam",
     "zhTw": "平衡木倒立靜止練習",
-    "notes": "A three-second inverted balance on the beam.",
+    "notesZhTw": "在平衡木上倒立，保持三秒的平衡。",
+    "notesEn": "A three-second inverted balance on the beam.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "YPPUG77zTbQ",
+        "title": "How to Do a Handstand on Beam – Gymnastics Tips & Drills",
+        "channel": "GymnasticsHQ",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "ph-handstand-travel-with-full-turn-dismount",
@@ -976,7 +1250,8 @@
     "kind": "element",
     "en": "Handstand travel with full turn dismount",
     "zhTw": "倒立移位轉體 360° 下",
-    "notes": "The gymnast travels the length of the horse in handstand and turns off.",
+    "notesZhTw": "沿鞍馬移位至倒立，轉體 360° 後下馬。",
+    "notesEn": "The gymnast travels along the horse into handstand and completes a full turn to dismount.",
     "aliases": [],
     "abbr": [],
     "cop": {
@@ -998,7 +1273,8 @@
     "kind": "element",
     "en": "Healy pirouette",
     "zhTw": "希利單臂轉體 360°",
-    "notes": "A one-arm turn from handstand back to support.",
+    "notesZhTw": "由倒立以單臂支撐轉身，回到支撐。",
+    "notesEn": "A one-arm turn from handstand back to support.",
     "aliases": ["Healy"],
     "abbr": [],
     "cop": {
@@ -1010,7 +1286,15 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "Hxp3RLCQ22c",
+        "title": "Parallel bars Healy",
+        "channel": "Jak Urlacher",
+        "checkedAt": "2026-12-31",
+        "athlete": "Jak Urlacher"
+      }
+    ],
     "sourceId": "88888888-1111-1111-1111-111111111112"
   },
   {
@@ -1020,12 +1304,20 @@
     "kind": "drill",
     "en": "Hollow body hold",
     "zhTw": "含胸收腹靜止練習",
-    "notes": "Hollow describes a curved shape with the ribs drawn in.",
+    "notesZhTw": "含胸收腹是胸腔內收、身體呈弧形的姿勢。",
+    "notesEn": "Hollow describes a curved shape with the ribs drawn in.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "JnuYfsJ3CKg",
+        "title": "How to Do a Hollow Body Hold : Gymnastics",
+        "channel": "eHowSports",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "sr-honma-to-iron-cross",
@@ -1034,7 +1326,8 @@
     "kind": "element",
     "en": "Honma to iron cross",
     "zhTw": "本間上成十字支撐",
-    "notes": "The swing leads directly into a cross.",
+    "notesZhTw": "擺動後直接進入十字支撐。",
+    "notesEn": "The swing leads directly into a cross.",
     "aliases": ["Homma to cross"],
     "abbr": [],
     "cop": {
@@ -1056,7 +1349,8 @@
     "kind": "element",
     "en": "Inlocate to handstand",
     "zhTw": "直臂前擺成手倒立",
-    "notes": "The swing finishes in a vertical support.",
+    "notesZhTw": "直臂擺動後，身體上升至吊環倒立。",
+    "notesEn": "The swing finishes in a vertical support.",
     "aliases": [],
     "abbr": [],
     "cop": {
@@ -1068,7 +1362,14 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "KCpmBy_oO2E",
+        "title": "Still Rings High Inlocate into Handstand",
+        "channel": "Alex Wright",
+        "checkedAt": "2026-12-31"
+      }
+    ],
     "sourceId": "77777777-1111-1111-1111-111111111111"
   },
   {
@@ -1078,7 +1379,8 @@
     "kind": "element",
     "en": "Jaeger salto",
     "zhTw": "耶格爾前空翻再抓槓",
-    "notes": "A forward salto away from the high bar and back to regrasp.",
+    "notesZhTw": "離開高槓向前空翻，再次抓住高槓。",
+    "notesEn": "A forward salto away from the high bar and back to regrasp.",
     "aliases": ["Jäger", "Jaeger"],
     "abbr": [],
     "cop": {
@@ -1090,7 +1392,15 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "wU5Ah4b2ZsM",
+        "title": "Addy Womeldorph Slow-Mo Jaeger",
+        "channel": "FloGymnastics",
+        "checkedAt": "2026-12-31",
+        "athlete": "Addy Womeldorph"
+      }
+    ],
     "sourceId": "11111111-dddd-dddd-dddd-dddddddddddd"
   },
   {
@@ -1100,7 +1410,8 @@
     "kind": "element",
     "en": "Jonasson salto",
     "zhTw": "約納松屈體翻騰成懸垂",
-    "notes": "Look for the piked body position during the rotation.",
+    "notesZhTw": "向前屈體翻騰兩周後回到懸垂，雙膝保持伸直。",
+    "notesEn": "Two forward rotations in a pike position lead back to hang.",
     "aliases": ["Jonasson"],
     "abbr": [],
     "cop": {
@@ -1112,7 +1423,14 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "xpho7yVFLs4",
+        "title": "Jonasson  - Double Salto Forward Piked To Hang on Rings",
+        "channel": "Skill Repository",
+        "checkedAt": "2026-12-31"
+      }
+    ],
     "sourceId": "77777777-1111-1111-1111-111111111112"
   },
   {
@@ -1122,12 +1440,20 @@
     "kind": "element",
     "en": "Kasamatsu",
     "zhTw": "笠松跳",
-    "notes": "A turning entry with a twisting salto after hand support.",
+    "notesZhTw": "以轉體方式進入，雙手撐馬後做轉體空翻。",
+    "notesEn": "A turning entry with a twisting salto after hand support.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "1-AbCYpf7qM",
+        "title": "Kasamatsu vault",
+        "channel": "Andre Dobroskok",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "ub-kip-to-cast-handstand",
@@ -1136,12 +1462,20 @@
     "kind": "combo",
     "en": "Kip to cast handstand",
     "zhTw": "屈伸上接擺起倒立",
-    "notes": "The kip finishes in support and flows into a cast.",
+    "notesZhTw": "屈伸上完成於支撐，順勢接擺起動作。",
+    "notesEn": "The kip finishes in support and flows into a cast.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "k6EQYALWMXU",
+        "title": "Tyra's Kip Cast to Handstand Layout Flyaway",
+        "channel": "North Edmonton Gymnastics Club",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "hb-kovacs",
@@ -1150,7 +1484,8 @@
     "kind": "element",
     "en": "Kovacs",
     "zhTw": "科瓦奇後空翻兩周越槓再抓槓",
-    "notes": "A double backward salto over the bar to regrasp.",
+    "notesZhTw": "向後翻兩周越過單槓後再次抓槓。",
+    "notesEn": "A double backward salto over the bar to regrasp.",
     "aliases": ["Kovács"],
     "abbr": [],
     "cop": {
@@ -1162,7 +1497,15 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "CU--Oa_NWnI",
+        "title": "Kovacs training on high bar",
+        "channel": "Mans Stenberg",
+        "checkedAt": "2026-12-31",
+        "athlete": "Mans Stenberg"
+      }
+    ],
     "sourceId": "99999999-2222-2222-2222-222222222222"
   },
   {
@@ -1172,12 +1515,21 @@
     "kind": "combo",
     "en": "L-sit to handstand",
     "zhTw": "直角支撐接慢起倒立",
-    "notes": "The press starts with the legs horizontal in front.",
+    "notesZhTw": "慢起倒立從雙腿水平置於身體前方開始。",
+    "notesEn": "The press starts with the legs horizontal in front.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "lHkgczF1MDg",
+        "title": "Rings L-sit Straight Body Press to Handstand",
+        "channel": "Lachlan Walker",
+        "checkedAt": "2026-12-31",
+        "athlete": "Lachlan Walker"
+      }
+    ]
   },
   {
     "id": "bb-layout-step-out",
@@ -1186,12 +1538,20 @@
     "kind": "element",
     "en": "Layout step-out",
     "zhTw": "直體後空翻分腿落木",
-    "notes": "The legs separate for a one-foot-at-a-time landing.",
+    "notesZhTw": "直體後空翻時雙腿前後分開，雙腳依序落木。",
+    "notesEn": "The legs separate for a one-foot-at-a-time landing.",
     "aliases": ["Layout stepout"],
     "abbr": ["LOSO"],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "2t5dxQxt2jw",
+        "title": "#GymnasticsHowTo: Layout Step Out on Beam",
+        "channel": "Shannon Miller",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "bb-low-beam-back-handspring",
@@ -1200,12 +1560,20 @@
     "kind": "drill",
     "en": "Low beam back handspring",
     "zhTw": "低木後手翻練習",
-    "notes": "The low beam is used for alignment practice.",
+    "notesZhTw": "使用低木練習以調整身體對位。",
+    "notesEn": "The low beam is used for alignment practice.",
     "aliases": [],
     "abbr": ["BHS"],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "GeOIM7pJzEk",
+        "title": "Balance Beam Back Handspring Drill featuring Coach Amanda Borden",
+        "channel": "Gymnastics Tips",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "sr-maltese-cross",
@@ -1214,7 +1582,8 @@
     "kind": "element",
     "en": "Maltese cross",
     "zhTw": "燕式水平支撐",
-    "notes": "The body is horizontal at ring height.",
+    "notesZhTw": "雙臂向兩側伸直，身體俯臥呈水平，與吊環同高。",
+    "notesEn": "The body is horizontal at ring height.",
     "aliases": ["Swallow", "Maltese"],
     "abbr": [],
     "cop": {
@@ -1226,7 +1595,21 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "5CO1lAO9R3M",
+        "title": "Rings Inverted Iron Cross + Maltese + Iron Cross",
+        "channel": "Granosthenics",
+        "checkedAt": "2026-12-31"
+      },
+      {
+        "videoId": "6Rkv5LfU9kI",
+        "title": "Liu Yang's 🇨🇳 Winning Rings routine | Tokyo Replays",
+        "channel": "Olympic Games",
+        "checkedAt": "2026-12-31",
+        "athlete": "Liu Yang"
+      }
+    ],
     "sourceId": "77777777-2222-2222-2222-222222222222"
   },
   {
@@ -1236,7 +1619,8 @@
     "kind": "element",
     "en": "Moy to handstand",
     "zhTw": "莫伊上成倒立",
-    "notes": "The swing between the rails finishes in handstand.",
+    "notesZhTw": "雙槓間的擺動，最後完成於倒立。",
+    "notesEn": "The swing between the rails finishes in handstand.",
     "aliases": [],
     "abbr": [],
     "cop": {
@@ -1258,12 +1642,20 @@
     "kind": "drill",
     "en": "Moy to upper arm support",
     "zhTw": "莫伊上成掛臂練習",
-    "notes": "The upper arms contact the rails at the finish.",
+    "notesZhTw": "結束時上臂接觸雙槓。",
+    "notesEn": "The upper arms contact the rails at the finish.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "UKMGD2FMz8A",
+        "title": "Moy to Upper Arm on Parallel Bars featuring Coach Mark Williams",
+        "channel": "Gymnastics Tips",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "ph-mushroom-circles",
@@ -1272,12 +1664,20 @@
     "kind": "drill",
     "en": "Mushroom circles",
     "zhTw": "蘑菇頭全旋練習",
-    "notes": "Circles on a low rounded training apparatus.",
+    "notesZhTw": "在低矮圓頂的訓練器材上做全旋。",
+    "notesEn": "Circles on a low rounded training apparatus.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "OQc24Qne6RM",
+        "title": "Pommel Horse - Low Mushroom Circles",
+        "channel": "American Gymnast",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "fx-round-off",
@@ -1286,12 +1686,20 @@
     "kind": "element",
     "en": "Round-off",
     "zhTw": "踺子",
-    "notes": "A turning cartwheel action ending with both feet together.",
+    "notesZhTw": "類似側手翻的旋轉動作，最後雙腳併攏落地。",
+    "notesEn": "A turning cartwheel action ending with both feet together.",
     "aliases": ["Roundoff", "側手翻內轉"],
     "abbr": ["RO"],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "mpBZY8tof3k",
+        "title": "Skill Progressions #24: Round Offs",
+        "channel": "GymTactics",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "fx-round-off-to-back-handspring-to-full-twist",
@@ -1300,7 +1708,8 @@
     "kind": "combo",
     "en": "Round-off to back handspring to full twist",
     "zhTw": "踺子接後手翻接直體後空翻轉體 360°",
-    "notes": "The final salto includes one longitudinal turn.",
+    "notesZhTw": "最後的空翻包含沿縱軸一周的轉體。",
+    "notesEn": "The final salto includes one longitudinal turn.",
     "aliases": [],
     "abbr": ["RO + BHS + Full"],
     "cop": null,
@@ -1314,7 +1723,8 @@
     "kind": "element",
     "en": "Russian wendeswing on one pommel",
     "zhTw": "單環俄式轉體 360°",
-    "notes": "A full Russian turn on a single handle.",
+    "notesZhTw": "在單個鞍環上完成一次 360° 俄式轉體。",
+    "notesEn": "A full Russian turn on a single handle.",
     "aliases": ["Russian 360"],
     "abbr": [],
     "cop": {
@@ -1336,7 +1746,8 @@
     "kind": "element",
     "en": "Rybalko pirouette",
     "zhTw": "里巴爾科飛轉換握",
-    "notes": "An airborne turn above the bar with a change of grip.",
+    "notesZhTw": "在單槓上方騰空轉體，並換握。",
+    "notesEn": "An airborne turn above the bar with a change of grip.",
     "aliases": ["Rybalko"],
     "abbr": [],
     "cop": {
@@ -1348,7 +1759,14 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "a-2mxqYZ5AQ",
+        "title": "Horizontal Bar Rybalko Gymnastics Video",
+        "channel": "Code of Points",
+        "checkedAt": "2026-12-31"
+      }
+    ],
     "sourceId": "99999999-1111-1111-1111-111111111112"
   },
   {
@@ -1358,7 +1776,8 @@
     "kind": "element",
     "en": "Sivado travel",
     "zhTw": "西瓦多後移位",
-    "notes": "Backward travel along the horse.",
+    "notesZhTw": "併腿全旋時，身體沿鞍馬由一端向後移至另一端。",
+    "notesEn": "Backward travel along the horse.",
     "aliases": ["Sivado"],
     "abbr": [],
     "cop": {
@@ -1370,7 +1789,14 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "MLrIQDYzXdQ",
+        "title": "Gymnastics Explained - Magyar and Sivado",
+        "channel": "British Gymnastics",
+        "checkedAt": "2026-12-31"
+      }
+    ],
     "sourceId": "66666666-3333-3333-3333-333333333332"
   },
   {
@@ -1380,12 +1806,20 @@
     "kind": "drill",
     "en": "Spindle drill",
     "zhTw": "全旋轉體練習",
-    "notes": "The facing direction changes during the circles.",
+    "notesZhTw": "全旋過程中改變身體的面向。",
+    "notesEn": "The facing direction changes during the circles.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "2RRKSbrtxmo",
+        "title": "Circle Quarter Spindle Drill for Pommel Horse - Coach Mark Williams",
+        "channel": "Gymnastics Tips",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "bb-split-jump-to-wolf-jump",
@@ -1394,7 +1828,8 @@
     "kind": "combo",
     "en": "Split jump to wolf jump",
     "zhTw": "劈腿跳接狼跳",
-    "notes": "A split in the air followed by a jump with one bent leg and one extended leg.",
+    "notesZhTw": "空中劈腿後，接著一腿彎曲、一腿伸直的狼跳。",
+    "notesEn": "A split in the air followed by a jump with one bent leg and one extended leg.",
     "aliases": [],
     "abbr": [],
     "cop": null,
@@ -1408,12 +1843,20 @@
     "kind": "drill",
     "en": "Sprint and board hurdle",
     "zhTw": "助跑跨步上板練習",
-    "notes": "The hurdle connects the run to the two-foot board contact.",
+    "notesZhTw": "跨步連接助跑與雙腳踏板接觸。",
+    "notesEn": "The hurdle connects the run to the two-foot board contact.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "FXk3hSZRTCs",
+        "title": "Level 1- Run,Hurdle, Punch spring board- VAULT",
+        "channel": "Royal Gymnastics",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "hb-stalder-to-handstand",
@@ -1422,7 +1865,8 @@
     "kind": "element",
     "en": "Stalder to handstand",
     "zhTw": "分腿近槓後迴環成倒立",
-    "notes": "A backward straddle circle close to the bar.",
+    "notesZhTw": "雙腿分開貼近單槓做向後迴環，最後伸展至倒立。",
+    "notesEn": "A backward straddle circle close to the bar finishes in handstand.",
     "aliases": ["Stalder"],
     "abbr": [],
     "cop": {
@@ -1434,7 +1878,14 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "cK8pYrhBIMs",
+        "title": "Gymnastics - Stalder on High Bar",
+        "channel": "FB CURVES 3D GYM",
+        "checkedAt": "2026-12-31"
+      }
+    ],
     "sourceId": "99999999-3333-3333-3333-333333333331"
   },
   {
@@ -1444,12 +1895,26 @@
     "kind": "drill",
     "en": "Stick landing drill",
     "zhTw": "落地穩停練習",
-    "notes": "A stuck landing has no extra steps or hops.",
+    "notesZhTw": "穩停落地是沒有多餘的步伐或跳動。",
+    "notesEn": "A stuck landing has no extra steps or hops.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "uRsU2nRcLpI",
+        "title": "Get More STUCK LANDINGS in Gymnastics With These 5 Drills!",
+        "channel": "SHIFT Movement Science and Gymnastics Education",
+        "checkedAt": "2026-12-31"
+      },
+      {
+        "videoId": "SLXdnWocnfs",
+        "title": "Best Stuck Landings in Women's Artistic Gymnastics at the Olympics | Top Moments",
+        "channel": "Olympic Games",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "ub-straight-body-cast-to-handstand",
@@ -1458,7 +1923,8 @@
     "kind": "element",
     "en": "Straight-body cast to handstand",
     "zhTw": "直體擺起成倒立",
-    "notes": "The body rises from front support to vertical without straddling.",
+    "notesZhTw": "不分腿，身體由前支撐上升至垂直。",
+    "notesEn": "The body rises from front support to vertical without straddling.",
     "aliases": ["Cast to handstand"],
     "abbr": ["CHS"],
     "cop": {
@@ -1470,7 +1936,14 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "0RqGl8hJMOI",
+        "title": "Straight Body Cast Handstand - Bars -  (1st time competing) Level 7",
+        "channel": "KC",
+        "checkedAt": "2026-12-31"
+      }
+    ],
     "sourceId": "11111111-aaaa-aaaa-aaaa-aaaaaaaaaaaa"
   },
   {
@@ -1480,12 +1953,20 @@
     "kind": "drill",
     "en": "Support hold",
     "zhTw": "直臂支撐靜止練習",
-    "notes": "The body is above the rings with straight arms.",
+    "notesZhTw": "身體在吊環上方，雙臂保持伸直。",
+    "notesEn": "The body is above the rings with straight arms.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "fSPFAp9BRJU",
+        "title": "Ring support hold - is your technique like this?",
+        "channel": "Handspring Gymnastics",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "pb-swing-to-handstand-to-half-turn",
@@ -1494,7 +1975,8 @@
     "kind": "combo",
     "en": "Swing to handstand to half turn",
     "zhTw": "擺動成倒立接轉體 180°",
-    "notes": "The half turn follows the rise to handstand.",
+    "notesZhTw": "上升到倒立後，再接 180° 轉體。",
+    "notesEn": "The half turn follows the rise to handstand.",
     "aliases": [],
     "abbr": [],
     "cop": null,
@@ -1508,7 +1990,8 @@
     "kind": "element",
     "en": "Switch ring leap",
     "zhTw": "交換腿結環跳",
-    "notes": "A leg change into a ring shape with the rear knee bent.",
+    "notesZhTw": "換腿後形成環狀，後腿膝蓋彎曲。",
+    "notesEn": "A leg change into a ring shape with the rear knee bent.",
     "aliases": [],
     "abbr": [],
     "cop": {
@@ -1520,7 +2003,14 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "ych6PP4b0kw",
+        "title": "Women's Floor Exercise Switch Leap to Ring Position Gymnastics Video",
+        "channel": "Code of Points",
+        "checkedAt": "2026-12-31"
+      }
+    ],
     "sourceId": "33333333-aaaa-aaaa-aaaa-aaaaaaaaaaaa"
   },
   {
@@ -1530,7 +2020,8 @@
     "kind": "element",
     "en": "Switch split leap",
     "zhTw": "交換腿劈腿跳",
-    "notes": "The leading leg changes before the split.",
+    "notesZhTw": "起跳後先交換前後腿，再於空中呈前後劈腿姿勢。",
+    "notesEn": "The leading leg changes before the split.",
     "aliases": ["Switch leap"],
     "abbr": [],
     "cop": {
@@ -1542,7 +2033,14 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "w_ksAA-vKkk",
+        "title": "Balance Beam Switch Leap Gymnastics Video",
+        "channel": "Code of Points",
+        "checkedAt": "2026-12-31"
+      }
+    ],
     "sourceId": "22222222-aaaa-aaaa-aaaa-aaaaaaaaaaaa"
   },
   {
@@ -1552,7 +2050,8 @@
     "kind": "drill",
     "en": "Table block drill",
     "zhTw": "跳馬推手練習",
-    "notes": "Block refers to the push away from the vault table.",
+    "notesZhTw": "推手指的是雙手推離跳馬台的動作。",
+    "notesEn": "Block refers to the push away from the vault table.",
     "aliases": [],
     "abbr": [],
     "cop": null,
@@ -1566,12 +2065,20 @@
     "kind": "drill",
     "en": "Tap swings",
     "zhTw": "鞭打擺動練習",
-    "notes": "The swing alternates hollow and arched shapes.",
+    "notesZhTw": "擺動時交替呈現含胸與背弓姿勢。",
+    "notesEn": "The swing alternates hollow and arched shapes.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "rCe1Z0C9WnI",
+        "title": "Tap Swings on Bars featuring Coach Mary Lee Tracy",
+        "channel": "Gymnastics Tips",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "ph-thomas-flair-in-cross-support",
@@ -1580,7 +2087,8 @@
     "kind": "element",
     "en": "Thomas flair in cross support",
     "zhTw": "交叉支撐托馬斯全旋",
-    "notes": "The legs stay apart during the circle.",
+    "notesZhTw": "全旋過程中雙腿保持分開。",
+    "notesEn": "The legs stay apart during the circle.",
     "aliases": ["Thomas flare", "Flair"],
     "abbr": [],
     "cop": {
@@ -1592,7 +2100,14 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "FDzpThhsDS4",
+        "title": "The Thomas Flair - PH",
+        "channel": "TheGymJunkies",
+        "checkedAt": "2026-12-31"
+      }
+    ],
     "sourceId": "66666666-2222-2222-2222-222222222221"
   },
   {
@@ -1602,12 +2117,20 @@
     "kind": "drill",
     "en": "Tkatchev catch drill",
     "zhTw": "特卡切夫再抓槓練習",
-    "notes": "The focus is the regrasp after counter-flight.",
+    "notesZhTw": "練習重點是反向騰空後的再抓槓。",
+    "notesEn": "The focus is the regrasp after counter-flight.",
     "aliases": ["Tkachev catch drill"],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "Z_c6Y9UR2Oc",
+        "title": "Tkatchev Break down & Useful drills compilation",
+        "channel": "Shun Gym",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "hb-toes-to-bar",
@@ -1616,7 +2139,8 @@
     "kind": "drill",
     "en": "Toes to bar",
     "zhTw": "懸垂舉腿觸槓",
-    "notes": "The feet rise to the bar from hang.",
+    "notesZhTw": "由懸垂位置將雙腳舉至單槓。",
+    "notesEn": "The feet rise to the bar from hang.",
     "aliases": ["Toes-to-bar"],
     "abbr": ["TTB"],
     "cop": null,
@@ -1630,12 +2154,20 @@
     "kind": "element",
     "en": "Triple-twisting back layout",
     "zhTw": "直體後空翻轉體 1080°",
-    "notes": "Three twists in a single backward salto.",
+    "notesZhTw": "一次後空翻中完成三周轉體。",
+    "notesEn": "Three twists in a single backward salto.",
     "aliases": ["Triple full"],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "MfiQxQyP2gA",
+        "title": "Triple Twists: A Montage - Women's Artistic Gymnastics (WAG)",
+        "channel": "triple twisting double bagel",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "vt-tsukahara-tuck",
@@ -1644,12 +2176,20 @@
     "kind": "element",
     "en": "Tsukahara tuck",
     "zhTw": "塚原團身跳",
-    "notes": "A turning handspring entry followed by a tucked back salto.",
+    "notesZhTw": "以轉體進入，接著做團身後空翻。",
+    "notesEn": "A turning handspring entry followed by a tucked back salto.",
     "aliases": ["Tucked Tsukahara"],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "7xSjMYy6spk",
+        "title": "Tsukahara Tuck Clip 140",
+        "channel": "National NAWGJ",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "sr-yamawaki",
@@ -1658,7 +2198,8 @@
     "kind": "element",
     "en": "Yamawaki",
     "zhTw": "山脇前翻成懸垂",
-    "notes": "A forward rotation through support back to hang.",
+    "notesZhTw": "向前翻轉經過支撐，回到懸垂。",
+    "notesEn": "A forward rotation through support back to hang.",
     "aliases": [],
     "abbr": [],
     "cop": {
@@ -1670,7 +2211,15 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "MHnAcUFsNr0",
+        "title": "Yamawaki on Rings",
+        "channel": "Finn Grenstam",
+        "checkedAt": "2026-12-31",
+        "athlete": "Finn Grenstam"
+      }
+    ],
     "sourceId": "77777777-3333-3333-3333-333333333331"
   },
   {
@@ -1680,7 +2229,8 @@
     "kind": "element",
     "en": "Yurchenko one and a half",
     "zhTw": "尤爾琴科轉體 540°",
-    "notes": "One and a half twists after the block from the table.",
+    "notesZhTw": "從跳馬台推離後，完成一周半轉體。",
+    "notesEn": "One and a half twists after the block from the table.",
     "aliases": ["Yurchenko 1.5 twist"],
     "abbr": ["Y1.5"],
     "cop": {
@@ -1692,7 +2242,15 @@
       "source": "seed-unverified"
     },
     "reviewStatus": "draft",
-    "clips": [],
+    "clips": [
+      {
+        "videoId": "pS_Ub2HLUGE",
+        "title": "Emily Johnson - Fall 2024 - Vault - Yurchenko 1.5",
+        "channel": "Champion Gymnastics",
+        "checkedAt": "2026-12-31",
+        "athlete": "Emily Johnson"
+      }
+    ],
     "sourceId": "44444444-bbbb-bbbb-bbbb-bbbbbbbbbbbb"
   },
   {
@@ -1702,11 +2260,19 @@
     "kind": "drill",
     "en": "Yurchenko round-off entry",
     "zhTw": "尤爾琴科踺子上板練習",
-    "notes": "The round-off ends with both feet on the board.",
+    "notesZhTw": "踺子結束時，雙腳同時踏在踏板上。",
+    "notesEn": "The round-off ends with both feet on the board.",
     "aliases": [],
     "abbr": [],
     "cop": null,
     "reviewStatus": "draft",
-    "clips": []
+    "clips": [
+      {
+        "videoId": "ZjpCHZHuD04",
+        "title": "Gymnastics Explained - Yurchenko",
+        "channel": "British Gymnastics",
+        "checkedAt": "2026-12-31"
+      }
+    ]
   }
 ]

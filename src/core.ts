@@ -18,6 +18,8 @@ export interface Clip {
   videoId: string;
   channel: string;
   title?: string;
+  athlete?: string;
+  checkedAt?: string;
   startSec?: number;
   endSec?: number;
 }
@@ -27,7 +29,10 @@ export type Term = Omit<
 > & {
   apparatus: keyof typeof apparatus;
   kind: keyof typeof kinds;
+  notesZhTw: string;
+  notesEn: string;
   clips: Clip[];
+  pronunciationHint?: string;
   cop: {
     edition: string;
     source: string;
@@ -37,7 +42,12 @@ export type Term = Omit<
     value?: number;
   } | null;
 };
-export const terms = raw as Term[];
+export const baseTerms = raw as Term[];
+/** Live list: equals the shipped data plus any coach edits saved on this device. */
+export const terms: Term[] = [...baseTerms];
+export function replaceTerms(list: Term[]) {
+  terms.splice(0, terms.length, ...list);
+}
 export const defaults = {
   query: "",
   discipline: "",
