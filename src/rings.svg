@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="240" viewBox="0 0 470 240">
+<defs>
+<linearGradient id="r" x2=".8" y2="1"><stop stop-color="#f5ffcb"/><stop offset=".65" stop-color="#d3ff73"/><stop offset="1" stop-color="#94cf43"/></linearGradient>
+<pattern id="dot" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.3" fill="#58b5ab"/></pattern>
+<g id="ring"><path d="M-5 -200V-40Q0 -25 5 -40V-200" fill="none" stroke="#54bbac" stroke-width="6"/><ellipse cy="5" rx="45" ry="48" stroke="#003f40" stroke-width="14" fill="none"/><ellipse rx="45" ry="48" stroke="url(#r)" stroke-width="12" fill="none"/><path d="M0 -82V-46" stroke="#187467" stroke-width="16"/><path d="M-6 -75H6M-6 -70H6M-6 -65H6" stroke="#7acdb9" stroke-width="2"/></g>
+</defs>
+<path d="M0 240 250 0H470V240" fill="#116560"/><path d="M90 240 340 0H470L220 240" fill="#14776d"/>
+<path d="M5 217 273 -40M260 271 505 34" stroke="#4daca1" fill="none"/>
+<circle cx="379" cy="173" r="115" fill="url(#dot)"/>
+<g transform="rotate(14 276 118)"><use href="#ring" x="195" y="135"/><use href="#ring" x="349" y="135"/></g>
+</svg>
