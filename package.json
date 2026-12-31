@@ -8,7 +8,8 @@
     "validate": "node scripts/validate-data.mjs",
     "test": "vitest run",
     "format": "prettier --write src scripts",
-    "apply-review": "node scripts/apply-review.mjs"
+    "apply-review": "node scripts/apply-review.mjs",
+    "generate-audio": "node scripts/generate-audio.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.97.0",

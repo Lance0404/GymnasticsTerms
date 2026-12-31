@@ -7,7 +7,7 @@ A mobile English vocabulary tutor for Taiwanese MAG and WAG athletes. The static
 ## Learn at the gym
 
 - Switch between 繁體中文 and English. Search both languages, aliases, abbreviations and Code of Points numbers. Combine filters for discipline, apparatus, term type, difficulty and review status.
-- Hear English terms at normal or reduced speed using the device's speech engine. Listening activities need an available English voice.
+- Hear English terms at 1× or pitch-preserved 0.75×. Missing or failed clips use the device’s English speech engine.
 - Load a YouTube video on demand, slow it down, replay or loop it. If embedding fails, try another clip or open the timestamped YouTube link. Terms without clips offer an Olympic video search.
 - Practice Chinese to English, English to Chinese or listening with Leitner cards. Correct answers schedule reviews after 1, 3, 7, 14 and 30 days. Misses return after 10 minutes. Progress stays in this browser. Export JSON before changing devices or clearing site data. Import replaces existing progress after confirmation.
 - Take ten multiple-choice or listening questions and review mistakes. Small apparatus pools may repeat a term.
@@ -61,3 +61,9 @@ node scripts/check-youtube-links.mjs
 Open the local URL printed by Vite. The default base is `/GymnasticsTerms/`. Set `VITE_BASE_PATH=/` for a root deployment. Hash routes support direct links and refreshes.
 
 The Pages workflow validates, tests, builds and deploys `dist` on pushes to main or manual dispatch. Set the Pages source to GitHub Actions. The weekly video workflow uses oEmbed without a key. For duration, privacy, embedding and Taiwan region checks, configure the repository Actions secret `YOUTUBE_API_KEY` with YouTube Data API v3 access. Keep it out of client code. Both workflows can be launched from the Actions tab.
+
+## English pronunciation
+
+With Node 24 and [uv](https://docs.astral.sh/uv/) installed, run `npm run generate-audio` to generate missing or changed English terms with free Edge TTS (`en-US-AndrewMultilingualNeural`). Only the spoken English term goes to Microsoft. Edit `scripts/pronunciation-overrides.json` for names and combinations. Commit the MP3s and manifest in `public/audio/` together.
+
+Replace any `public/audio/<id>.mp3` with a coach recording and rerun the command to refresh byte counts. Unchanged terms keep their recordings. A spoken-text or voice change regenerates the affected clips. `npm run generate-audio -- --force` overwrites all recordings.

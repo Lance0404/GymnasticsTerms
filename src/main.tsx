@@ -1,3 +1,4 @@
+import { stopPlayback } from "./audio";
 import { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import {
@@ -177,10 +178,12 @@ function App() {
     [speed, rate] = useState(1),
     [f, filter] = useState(defaults);
   useEffect(() => {
+    // Some browsers populate the fallback voice list asynchronously.
+    window.speechSynthesis?.getVoices();
     function changed() {
       go(location.hash);
       window.scrollTo(0, 0);
-      window.speechSynthesis?.cancel();
+      stopPlayback();
     }
     window.addEventListener("hashchange", changed);
     return () => window.removeEventListener("hashchange", changed);

@@ -1,5 +1,5 @@
 import { Converter } from "opencc-js";
-import { readFileSync } from "node:fs";
+import { readFileSync, statSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 export const data = JSON.parse(
   readFileSync(new URL("../src/data/elements.json", import.meta.url), "utf8"),
@@ -94,10 +94,41 @@ export function validate(entries) {
     }
   }
 }
+function validateAudio() {
+  const dir = new URL("../public/audio/", import.meta.url);
+  const { voice, generatedAt, entries } = JSON.parse(
+    readFileSync(new URL("manifest.json", dir), "utf8"),
+  );
+  if (
+    typeof voice !== "string" ||
+    !voice.trim() ||
+    !Number.isFinite(Date.parse(generatedAt)) ||
+    !entries ||
+    Array.isArray(entries) ||
+    Object.keys(entries).length !== data.length
+  )
+    throw Error("Invalid audio manifest or entry count");
+  for (const { id } of data) {
+    const entry = entries[id];
+    if (
+      entry?.file !== id + ".mp3" ||
+      !/^[a-f0-9]{64}$/.test(entry.hash) ||
+      typeof entry.spokenText !== "string" ||
+      !entry.spokenText.trim() ||
+      !Number.isSafeInteger(entry.bytes) ||
+      entry.bytes <= 0
+    )
+      throw Error("Invalid audio entry for " + id);
+    const file = statSync(new URL(entry.file, dir));
+    if (!file.isFile() || !file.size)
+      throw Error("Empty or invalid MP3 for " + id);
+  }
+}
 if (
   process.argv[1] &&
   import.meta.url === pathToFileURL(process.argv[1]).href
 ) {
   validate(data);
-  console.log(data.length, "terms validated");
+  validateAudio();
+  console.log(data.length, "terms and audio clips validated");
 }

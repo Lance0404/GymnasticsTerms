@@ -1,4 +1,12 @@
-import { createContext, useContext, useState, type ReactNode } from "react";
+import {
+  createContext,
+  useContext,
+  useEffect,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
+import { playTerm, type PlaybackStatus } from "./audio";
 import { Volume2, RotateCcw } from "lucide-react";
 import {
   apparatus,
@@ -16,33 +24,27 @@ export function useText() {
 export function Speak({ term, label }: { term: Term; label?: string }) {
   const { speed } = useContext(Settings),
     t = useText();
-  const [error, setError] = useState(false);
+  const [status, setStatus] = useState<PlaybackStatus>("idle");
+  const stop = useRef<() => void>(undefined);
+  useEffect(() => {
+    setStatus("idle");
+    return () => stop.current?.();
+  }, [term.id, term.en]);
   function play() {
-    try {
-      speechSynthesis.cancel();
-      const speech = new SpeechSynthesisUtterance(term.en);
-      speech.lang = "en-US";
-      speech.rate = speed;
-      speech.onerror = (e) => {
-        if (!["canceled", "interrupted"].includes(e.error)) setError(true);
-      };
-      setError(false);
-      speechSynthesis.speak(speech);
-    } catch {
-      setError(true);
-    }
+    stop.current = playTerm(term, speed, setStatus);
   }
   return (
     <>
       <button
         className="sound"
+        aria-pressed={status === "playing"}
         aria-label={t("播放發音", "Listen")}
         onClick={play}
       >
         <Volume2 size={19} />
         {label}
       </button>
-      {error && (
+      {status === "error" && (
         <small role="alert">{t("此裝置無法發音", "Speech unavailable")}</small>
       )}
     </>

@@ -1,0 +1,540 @@
+{
+  "voice": "en-US-AndrewMultilingualNeural",
+  "generatedAt": "2026-12-31T07:42:13.877Z",
+  "entries": {
+    "fx-back-handspring": {
+      "file": "fx-back-handspring.mp3",
+      "hash": "5fee3b0f5a9e54231116a82b345241c3c433568a055a1219bbd31a9ffd94169a",
+      "bytes": 11232,
+      "spokenText": "Back handspring"
+    },
+    "bb-back-handspring-to-layout-step-out": {
+      "file": "bb-back-handspring-to-layout-step-out.mp3",
+      "hash": "c908f8798936dce1c3a54cdb1e5e1207ae9d12474ff8a55e8c6fe36b689c6e91",
+      "bytes": 16416,
+      "spokenText": "Back handspring to layout step-out"
+    },
+    "fx-cartwheel": {
+      "file": "fx-cartwheel.mp3",
+      "hash": "9e207b914b93b280693d4621cec8a5db0f25bf9e780cdf1f8648eb1cdad8bdeb",
+      "bytes": 11232,
+      "spokenText": "Cartwheel"
+    },
+    "sr-iron-cross": {
+      "file": "sr-iron-cross.mp3",
+      "hash": "2e46a5b1a0db56c1b3cf68eba0eab7d1aa8783429d481d10af68a2d4f6b45405",
+      "bytes": 11232,
+      "spokenText": "Iron cross"
+    },
+    "ph-magyar-to-sivado": {
+      "file": "ph-magyar-to-sivado.mp3",
+      "hash": "43d7351057f9e28c09402ee85b90814c264e81f2dad36a0b1872eb055e2480ad",
+      "bytes": 11232,
+      "spokenText": "Mah-gyar to Shee-vah-doh"
+    },
+    "ph-magyar-travel": {
+      "file": "ph-magyar-travel.mp3",
+      "hash": "a21a37fa7a5f156136fef966c6d87a47604a80427228f50c498bfcae49a0d1c6",
+      "bytes": 11232,
+      "spokenText": "Mah-gyar travel"
+    },
+    "ub-pak-salto": {
+      "file": "ub-pak-salto.mp3",
+      "hash": "23ef9e8b5bede6091067261e917d4c0e7bb11648dbd162040e05997e2ba59d8e",
+      "bytes": 11232,
+      "spokenText": "Pahk salto"
+    },
+    "fx-round-off-to-back-handspring": {
+      "file": "fx-round-off-to-back-handspring.mp3",
+      "hash": "5878ddc30ebad6065be84266b287637cfa8fbf7a327b3991078eee3d1e4c3078",
+      "bytes": 13536,
+      "spokenText": "Round-off, to back handspring"
+    },
+    "pb-tippelt": {
+      "file": "pb-tippelt.mp3",
+      "hash": "a7c3378c680188b8eb1b772508ddc15d6fb5733730da4fc0f57dac744955074f",
+      "bytes": 11232,
+      "spokenText": "Tip-elt"
+    },
+    "hb-tkatchev": {
+      "file": "hb-tkatchev.mp3",
+      "hash": "1da1d93807430327c4b9f258d2462c00ae3de2653f75f493f559797ecaf2ae78",
+      "bytes": 11232,
+      "spokenText": "Tkuh-chyov"
+    },
+    "ub-tkatchev": {
+      "file": "ub-tkatchev.mp3",
+      "hash": "1da1d93807430327c4b9f258d2462c00ae3de2653f75f493f559797ecaf2ae78",
+      "bytes": 11232,
+      "spokenText": "Tkuh-chyov"
+    },
+    "vt-yurchenko-full": {
+      "file": "vt-yurchenko-full.mp3",
+      "hash": "c904a7bc7877e801c5dbe4b9063311dce03de0a002c8bce08e7a73269e2072b2",
+      "bytes": 11232,
+      "spokenText": "Your-chen-ko full"
+    },
+    "sr-assisted-iron-cross-hold": {
+      "file": "sr-assisted-iron-cross-hold.mp3",
+      "hash": "69bffcc22fae9bf1ff432e9ee62d53ba12c51edf3c3333e9483ee34c7b8f717e",
+      "bytes": 11232,
+      "spokenText": "Assisted iron cross hold"
+    },
+    "fx-back-layout": {
+      "file": "fx-back-layout.mp3",
+      "hash": "af96b7f30bf264eca97d79bb0002eda184a3dd4de59598312dae9c57c543533d",
+      "bytes": 11232,
+      "spokenText": "Back layout"
+    },
+    "fx-back-layout-with-two-and-a-half-twists": {
+      "file": "fx-back-layout-with-two-and-a-half-twists.mp3",
+      "hash": "541c954bdf214bd5bef2c7968091fe16005440996dcc3b46a1e612765a893ed5",
+      "bytes": 17712,
+      "spokenText": "Back layout with two and a half twists"
+    },
+    "fx-back-tuck": {
+      "file": "fx-back-tuck.mp3",
+      "hash": "5159d4117e9de7cbc55df4bf908409507ab6005c1b1271b3ba88ab5cfab8a10a",
+      "bytes": 11232,
+      "spokenText": "Back tuck"
+    },
+    "pb-backward-giant-swing": {
+      "file": "pb-backward-giant-swing.mp3",
+      "hash": "a17479b3a9dbe45e0cc5892f7f071f41b544ed50a4f83a7fc36a3b3783bf0c9b",
+      "bytes": 11232,
+      "spokenText": "Backward giant swing"
+    },
+    "ph-backward-scissor-with-half-turn": {
+      "file": "ph-backward-scissor-with-half-turn.mp3",
+      "hash": "39cf4fb5979e9280b40533ae85ea50c9ca36045fece37247856f5784e9e82cae",
+      "bytes": 14112,
+      "spokenText": "Backward scissor with half turn"
+    },
+    "pb-basket-to-handstand": {
+      "file": "pb-basket-to-handstand.mp3",
+      "hash": "d6e1dda3f208b1f1e0b77acbf52d41dbd128a491aff2b36515a227f3a3d9bcaf",
+      "bytes": 11232,
+      "spokenText": "Basket to handstand"
+    },
+    "pb-cast-to-handstand": {
+      "file": "pb-cast-to-handstand.mp3",
+      "hash": "cdf89942bf76a49f16bb3940020e7a14f8e06a4f62e24153ec4d32d8cf2fdbd1",
+      "bytes": 11232,
+      "spokenText": "Cast to handstand"
+    },
+    "ub-cast-to-handstand-drill": {
+      "file": "ub-cast-to-handstand-drill.mp3",
+      "hash": "bc89cc6e5c5c8e7a16d12f08fffaf4b4f3efbbd91d2a6f654eb53ee3b551e295",
+      "bytes": 11232,
+      "spokenText": "Cast to handstand drill"
+    },
+    "fx-double-back-pike": {
+      "file": "fx-double-back-pike.mp3",
+      "hash": "2104a75d5069d874de585917af75401ac25e6ac89e89ae938fce688b9f13f225",
+      "bytes": 11232,
+      "spokenText": "Double back pike"
+    },
+    "fx-double-back-tuck": {
+      "file": "fx-double-back-tuck.mp3",
+      "hash": "b9f1673210e961e716e38ebfd621e30d3a8058ad5810e91594d63c8dd9901c35",
+      "bytes": 11232,
+      "spokenText": "Double back tuck"
+    },
+    "ub-double-layout-dismount": {
+      "file": "ub-double-layout-dismount.mp3",
+      "hash": "bd4566dc453b1c582d32c831a03044617e6d1ddf660b66115bae9aeb85a3f08e",
+      "bytes": 11232,
+      "spokenText": "Double layout dismount"
+    },
+    "pb-double-pike-dismount": {
+      "file": "pb-double-pike-dismount.mp3",
+      "hash": "160736deba224d2f78969775f70013d8252bd9123de3fc64a5a9083153827220",
+      "bytes": 11232,
+      "spokenText": "Double pike dismount"
+    },
+    "bb-double-tuck-dismount": {
+      "file": "bb-double-tuck-dismount.mp3",
+      "hash": "1ccd2d8afe8cb16fcc6af6064f08d6604c42287c04909a26b7ca3457c6d8313c",
+      "bytes": 11232,
+      "spokenText": "Double tuck dismount"
+    },
+    "fx-double-turn-to-leap": {
+      "file": "fx-double-turn-to-leap.mp3",
+      "hash": "16037d3b26c6e3524ea1928de061a83461e5e5780f5ad337ab37871cbdd916e0",
+      "bytes": 11232,
+      "spokenText": "Double turn to leap"
+    },
+    "vt-dragulescu": {
+      "file": "vt-dragulescu.mp3",
+      "hash": "7740e7a1d21c9e741575a9bd6b1034c7c32c035b506debe5562c6ddddaebaa05",
+      "bytes": 11232,
+      "spokenText": "Drah-goo-less-koo"
+    },
+    "hb-endo-with-full-pirouette": {
+      "file": "hb-endo-with-full-pirouette.mp3",
+      "hash": "a668c670c76a94979e413c7695b42746a9e337f6c6cf1ce0ad6ba31e66e7ac34",
+      "bytes": 11376,
+      "spokenText": "En-doh with full pirouette"
+    },
+    "fx-flair-to-handstand": {
+      "file": "fx-flair-to-handstand.mp3",
+      "hash": "ca0dc379c6628454c05e0898697795340ae796b41c8485b11eed41e3cca3c06a",
+      "bytes": 11232,
+      "spokenText": "Flair to handstand"
+    },
+    "hb-forward-giant-with-full-turn": {
+      "file": "hb-forward-giant-with-full-turn.mp3",
+      "hash": "42c26c7bcd4a73e58b1df217418949312ccbeaf4cbf1885c406adaeaae105bdb",
+      "bytes": 13968,
+      "spokenText": "Forward giant with full turn"
+    },
+    "fx-forward-roll": {
+      "file": "fx-forward-roll.mp3",
+      "hash": "fe93774c8efe02a077dce17bbabb9bfbef8be5b1297dec5deb920101d02813c3",
+      "bytes": 11232,
+      "spokenText": "Forward roll"
+    },
+    "ph-forward-scissor-with-travel": {
+      "file": "ph-forward-scissor-with-travel.mp3",
+      "hash": "431255a14d4bcadf05d1e0eec0133c498acd19dd1539a453e9fccc5f0d1a991a",
+      "bytes": 11376,
+      "spokenText": "Forward scissor with travel"
+    },
+    "fx-front-handspring": {
+      "file": "fx-front-handspring.mp3",
+      "hash": "a4719fe99fdaed9e069b64c6bd462793989810469fccbc65c81dbb7561dc4ab2",
+      "bytes": 11232,
+      "spokenText": "Front handspring"
+    },
+    "fx-front-handspring-to-front-layout": {
+      "file": "fx-front-handspring-to-front-layout.mp3",
+      "hash": "4cfb516942906f8b0d8b71671958c262da84c1240aacc66f835999579be68b01",
+      "bytes": 15120,
+      "spokenText": "Front handspring to front layout"
+    },
+    "fx-front-layout-to-front-full": {
+      "file": "fx-front-layout-to-front-full.mp3",
+      "hash": "5dace9dcff6df97af0b23d3a29d29b2bf42eca87c58d58335ab32c2a2b1059ec",
+      "bytes": 12384,
+      "spokenText": "Front layout to front full"
+    },
+    "fx-front-pike": {
+      "file": "fx-front-pike.mp3",
+      "hash": "e4c658ed78fe7c86e2527f877e84e9836e6ab750ca0a58cb14011ff4da32656e",
+      "bytes": 11232,
+      "spokenText": "Front pike"
+    },
+    "bb-full-turn-on-one-foot": {
+      "file": "bb-full-turn-on-one-foot.mp3",
+      "hash": "6b177fa22f435d74b58b7b3a9e9509e800c3dd46260248b856dce48f011adcc2",
+      "bytes": 11232,
+      "spokenText": "Full turn on one foot"
+    },
+    "sr-full-twisting-double-layout-dismount": {
+      "file": "sr-full-twisting-double-layout-dismount.mp3",
+      "hash": "9914bc571f99b164f4a6253e14af18336f1ddc8a6c1bb98125a9c8e1d34dd367",
+      "bytes": 17280,
+      "spokenText": "Full-twisting double layout dismount"
+    },
+    "hb-full-twisting-double-layout-dismount": {
+      "file": "hb-full-twisting-double-layout-dismount.mp3",
+      "hash": "9914bc571f99b164f4a6253e14af18336f1ddc8a6c1bb98125a9c8e1d34dd367",
+      "bytes": 17280,
+      "spokenText": "Full-twisting double layout dismount"
+    },
+    "hb-giant-to-flyaway": {
+      "file": "hb-giant-to-flyaway.mp3",
+      "hash": "6889da09100bfcc1b5071aee4f28a71150bc10168b3035fca83d2766132ff612",
+      "bytes": 11232,
+      "spokenText": "Giant to flyaway"
+    },
+    "ub-glide-kip": {
+      "file": "ub-glide-kip.mp3",
+      "hash": "edc4bca9c4b7b73f97e0cef51255fa3081d901e64dcac7281f0167889568e72e",
+      "bytes": 11232,
+      "spokenText": "Glide kip"
+    },
+    "vt-handspring-onto-stacked-mats": {
+      "file": "vt-handspring-onto-stacked-mats.mp3",
+      "hash": "18a0d23727a61a863dfc70fb40308b7adb47fb4f8ca75d09c1b06cdabc33379e",
+      "bytes": 12528,
+      "spokenText": "Handspring onto stacked mats"
+    },
+    "vt-handspring-vault": {
+      "file": "vt-handspring-vault.mp3",
+      "hash": "c35a96d1b9e10bf48c45bc6b86049327276f4c13324822a61f7e45a1cc0fcf5f",
+      "bytes": 11232,
+      "spokenText": "Handspring vault"
+    },
+    "fx-handstand": {
+      "file": "fx-handstand.mp3",
+      "hash": "234188fea6cc2a002a2f0aa3cbef34e671dc508b8e92d241f954566c4d65c31b",
+      "bytes": 11232,
+      "spokenText": "Handstand"
+    },
+    "pb-handstand-hold": {
+      "file": "pb-handstand-hold.mp3",
+      "hash": "6d0c36a218c217371abbf34bd069def111c4e24c8f1c4ba0910bd8c6ed220401",
+      "bytes": 11232,
+      "spokenText": "Handstand hold"
+    },
+    "bb-handstand-hold-on-beam": {
+      "file": "bb-handstand-hold-on-beam.mp3",
+      "hash": "1ccbf0e3e2c265b08982eef5356d4f2711a4f6108b3d45340b0c5c10b4a73ae3",
+      "bytes": 11232,
+      "spokenText": "Handstand hold on beam"
+    },
+    "ph-handstand-travel-with-full-turn-dismount": {
+      "file": "ph-handstand-travel-with-full-turn-dismount.mp3",
+      "hash": "79dba82a1c26d218c090c1cae92f3118dfbd0405239abbf859db6e91a689164c",
+      "bytes": 15696,
+      "spokenText": "Handstand travel with full turn dismount"
+    },
+    "pb-healy-pirouette": {
+      "file": "pb-healy-pirouette.mp3",
+      "hash": "2637a0a7ea75cbf6d20b8e44234fb6be75de50cc32bf32885dcc45741dfe40da",
+      "bytes": 11232,
+      "spokenText": "Hee-lee pirouette"
+    },
+    "fx-hollow-body-hold": {
+      "file": "fx-hollow-body-hold.mp3",
+      "hash": "bdbad4ab750eebde460ea6cd11d4ed92fcebb35175cdadcee95df6532e17af68",
+      "bytes": 11232,
+      "spokenText": "Hollow body hold"
+    },
+    "sr-honma-to-iron-cross": {
+      "file": "sr-honma-to-iron-cross.mp3",
+      "hash": "4dcf0fe1f4c1211b2ef580d46291f5e65e9fd51621cdbfb9f023d90a1a173031",
+      "bytes": 11376,
+      "spokenText": "Hohn-mah to iron cross"
+    },
+    "sr-inlocate-to-handstand": {
+      "file": "sr-inlocate-to-handstand.mp3",
+      "hash": "d32661a4596598b206b0c75b529ea20a70e007ce77b4a8457691953c663a65d3",
+      "bytes": 11952,
+      "spokenText": "Inlocate to handstand"
+    },
+    "ub-jaeger-salto": {
+      "file": "ub-jaeger-salto.mp3",
+      "hash": "b7db8bc0493872144b2e6345bed1803445aaf3db63a2666173807b83a63a55d8",
+      "bytes": 11232,
+      "spokenText": "Yay-ger salto"
+    },
+    "sr-jonasson-salto": {
+      "file": "sr-jonasson-salto.mp3",
+      "hash": "dc89444767fc4907d70c343720e24b161eda4fc8bd29cb5dd3fc74b4ee2b2f54",
+      "bytes": 11232,
+      "spokenText": "Yoh-nah-son salto"
+    },
+    "vt-kasamatsu": {
+      "file": "vt-kasamatsu.mp3",
+      "hash": "331012ba72d8979a4152659b4c64bf1359a53670622d9346bd1bb9cd564b54c4",
+      "bytes": 11232,
+      "spokenText": "Kah-sah-maht-soo"
+    },
+    "ub-kip-to-cast-handstand": {
+      "file": "ub-kip-to-cast-handstand.mp3",
+      "hash": "caad0b1b6ce437deff49116b1b8fde17a860d9f4eb0d2e117c65e661cede72eb",
+      "bytes": 11232,
+      "spokenText": "Kip to cast handstand"
+    },
+    "hb-kovacs": {
+      "file": "hb-kovacs.mp3",
+      "hash": "9db4e575efcb6e8c2ab0df634da764e2607c681c2c5217e27d43a2a56b28e46d",
+      "bytes": 11232,
+      "spokenText": "Koh-vach"
+    },
+    "sr-l-sit-to-handstand": {
+      "file": "sr-l-sit-to-handstand.mp3",
+      "hash": "6ddf00e274c564e0cf02865dee6b8613086eef87cbdbec2b18f7edb2c9b45fd8",
+      "bytes": 11232,
+      "spokenText": "Ell sit to handstand"
+    },
+    "bb-layout-step-out": {
+      "file": "bb-layout-step-out.mp3",
+      "hash": "0a94ff14950800c07cf4fb81c447174b5dc7b146696de787507f9f304c67b162",
+      "bytes": 11232,
+      "spokenText": "Layout step-out"
+    },
+    "bb-low-beam-back-handspring": {
+      "file": "bb-low-beam-back-handspring.mp3",
+      "hash": "aae135a4108f93e60aaf9945a866b4a305aaae787011cc8b7d632a3fd8756498",
+      "bytes": 11232,
+      "spokenText": "Low beam back handspring"
+    },
+    "sr-maltese-cross": {
+      "file": "sr-maltese-cross.mp3",
+      "hash": "015e733cab3921ab8e3430233111e7c8a2699a309e8095befd4a03a5eb21607d",
+      "bytes": 11232,
+      "spokenText": "Maltese cross"
+    },
+    "pb-moy-to-handstand": {
+      "file": "pb-moy-to-handstand.mp3",
+      "hash": "01b89ef1be3603933676211cc4797437244f6eb88053073aecd1424bd583e706",
+      "bytes": 11232,
+      "spokenText": "Moy to handstand"
+    },
+    "pb-moy-to-upper-arm-support": {
+      "file": "pb-moy-to-upper-arm-support.mp3",
+      "hash": "d78b27bd00b2feb431afec17a69d0f95d9198a419430e69fb598433538e54203",
+      "bytes": 10080,
+      "spokenText": "Moy to upper arm support"
+    },
+    "ph-mushroom-circles": {
+      "file": "ph-mushroom-circles.mp3",
+      "hash": "163eb052b0a60cb604ab40278a3df63479cf91c857e0721f2f60fd1270da55c4",
+      "bytes": 11232,
+      "spokenText": "Mushroom circles"
+    },
+    "fx-round-off": {
+      "file": "fx-round-off.mp3",
+      "hash": "62afe297daa285a293e572af69f8307e5bd713a2810eed601c39c7570b4cc46f",
+      "bytes": 11232,
+      "spokenText": "Round-off"
+    },
+    "fx-round-off-to-back-handspring-to-full-twist": {
+      "file": "fx-round-off-to-back-handspring-to-full-twist.mp3",
+      "hash": "2d5ba1e2cac8e654514bf1be203af1d4a594acfc3a484170018fa4ff57e1c763",
+      "bytes": 20448,
+      "spokenText": "Round-off to back handspring to full twist"
+    },
+    "ph-russian-wendeswing-on-one-pommel": {
+      "file": "ph-russian-wendeswing-on-one-pommel.mp3",
+      "hash": "02c7e79145980d1a0d5254c537628ad5fc4e9786203b0c91d8c7cc81defb15d1",
+      "bytes": 14400,
+      "spokenText": "Russian vende swing on one pommel"
+    },
+    "hb-rybalko-pirouette": {
+      "file": "hb-rybalko-pirouette.mp3",
+      "hash": "d68d564c155ccfd434edf42510919d60783aa3610926298601130b5b18d34349",
+      "bytes": 11376,
+      "spokenText": "Ree-bahl-ko pirouette"
+    },
+    "ph-sivado-travel": {
+      "file": "ph-sivado-travel.mp3",
+      "hash": "898f486f46e41a3527ebd9391ee0e1db54d0c881d7f387fa712286bc022b5604",
+      "bytes": 11232,
+      "spokenText": "Shee-vah-doh travel"
+    },
+    "ph-spindle-drill": {
+      "file": "ph-spindle-drill.mp3",
+      "hash": "97a89c08828121a68d88e67b0a07ed050d84cffb08df093be6440e02f96a7898",
+      "bytes": 11232,
+      "spokenText": "Spindle drill"
+    },
+    "bb-split-jump-to-wolf-jump": {
+      "file": "bb-split-jump-to-wolf-jump.mp3",
+      "hash": "d570ebe9231bc25c4390a1c442d1eb4c38cfa977c1ae9e4c75ab4440e8788d66",
+      "bytes": 11808,
+      "spokenText": "Split jump to wolf jump"
+    },
+    "vt-sprint-and-board-hurdle": {
+      "file": "vt-sprint-and-board-hurdle.mp3",
+      "hash": "6648146662fcee70b520387a23c3987e1257fe7f274013017fd477a0a77ecbe4",
+      "bytes": 11664,
+      "spokenText": "Sprint and board hurdle"
+    },
+    "hb-stalder-to-handstand": {
+      "file": "hb-stalder-to-handstand.mp3",
+      "hash": "e847948e6d9de4d1ad21a3688babd074b3aec5dddf61e87d8c748a62d16598d3",
+      "bytes": 11808,
+      "spokenText": "Stahl-der to handstand"
+    },
+    "fx-stick-landing-drill": {
+      "file": "fx-stick-landing-drill.mp3",
+      "hash": "8497cbbde1e67d08cc22a4e701521fd444e105e37744dbf41caba6910bc40cfd",
+      "bytes": 11232,
+      "spokenText": "Stick landing drill"
+    },
+    "ub-straight-body-cast-to-handstand": {
+      "file": "ub-straight-body-cast-to-handstand.mp3",
+      "hash": "7c5dee505b358270a0b209970b406ac826d86a97e34108cb1630699e0b47b0a0",
+      "bytes": 13824,
+      "spokenText": "Straight-body cast to handstand"
+    },
+    "sr-support-hold": {
+      "file": "sr-support-hold.mp3",
+      "hash": "1b878efc36ae88a330c5dc99dedf1ba4b0cf48465e9eae825ecf72665e1ca12a",
+      "bytes": 11232,
+      "spokenText": "Support hold"
+    },
+    "pb-swing-to-handstand-to-half-turn": {
+      "file": "pb-swing-to-handstand-to-half-turn.mp3",
+      "hash": "91a11c233fde9a2fd7ec9d6c1d65e7bc7b9ad3761569c1c0ab7a3ba3368bc3e6",
+      "bytes": 13968,
+      "spokenText": "Swing to handstand to half turn"
+    },
+    "fx-switch-ring-leap": {
+      "file": "fx-switch-ring-leap.mp3",
+      "hash": "1d7f3ecf1d865d2c1771450276121efdd867a611bd8f48bcfa1c00d557e32bc2",
+      "bytes": 11232,
+      "spokenText": "Switch ring leap"
+    },
+    "bb-switch-split-leap": {
+      "file": "bb-switch-split-leap.mp3",
+      "hash": "c0b22f066c6de0996d2c3673d6dcb3c5a2b052c61349b23b7e3d051f8b0d9a89",
+      "bytes": 11232,
+      "spokenText": "Switch split leap"
+    },
+    "vt-table-block-drill": {
+      "file": "vt-table-block-drill.mp3",
+      "hash": "e30a1a21a79c0805a9019ed52254d96d4c1f06d913314af2c9674dfc4e1d0d08",
+      "bytes": 11232,
+      "spokenText": "Table block drill"
+    },
+    "ub-tap-swings": {
+      "file": "ub-tap-swings.mp3",
+      "hash": "75421d4eb2085d9380889944b806c019b20e6affbd463813870c0dab7aa8cad3",
+      "bytes": 11232,
+      "spokenText": "Tap swings"
+    },
+    "ph-thomas-flair-in-cross-support": {
+      "file": "ph-thomas-flair-in-cross-support.mp3",
+      "hash": "988153670407de330cf840aeca90bcd413f9cd5651dccc71375886045e4f2e9f",
+      "bytes": 14112,
+      "spokenText": "Thomas flair in cross support"
+    },
+    "hb-tkatchev-catch-drill": {
+      "file": "hb-tkatchev-catch-drill.mp3",
+      "hash": "249ff5d64b1385eee94cdca2211fe806e2bfcdf075cc12080ed387c3d4640657",
+      "bytes": 11232,
+      "spokenText": "Tkuh-chyov catch drill"
+    },
+    "hb-toes-to-bar": {
+      "file": "hb-toes-to-bar.mp3",
+      "hash": "5a89207ef448084ff099e79fc63d2f976c6609cee90b085bf4669ba10e22ef25",
+      "bytes": 11232,
+      "spokenText": "Toes to bar"
+    },
+    "fx-triple-twisting-back-layout": {
+      "file": "fx-triple-twisting-back-layout.mp3",
+      "hash": "7687f5cee2b99a05f3ad791d5056e6e93998602d53a8345e737e73546dfdba45",
+      "bytes": 12816,
+      "spokenText": "Triple-twisting back layout"
+    },
+    "vt-tsukahara-tuck": {
+      "file": "vt-tsukahara-tuck.mp3",
+      "hash": "40463ebdbd106871857478b6f76cc5899e50d0ca86dbe8c6b04d54296e379604",
+      "bytes": 11232,
+      "spokenText": "Tsoo-kah-hah-rah tuck"
+    },
+    "sr-yamawaki": {
+      "file": "sr-yamawaki.mp3",
+      "hash": "0b4cf5e63fac56ac860e78e897b0ae7d634e712d97a52282915379256e30f7c6",
+      "bytes": 11232,
+      "spokenText": "Yah-mah-wah-kee"
+    },
+    "vt-yurchenko-one-and-a-half": {
+      "file": "vt-yurchenko-one-and-a-half.mp3",
+      "hash": "03286ca9f95232d6731cf8eabcdb73db78f3f9aadaf675fe1a6b131cd3f4190d",
+      "bytes": 13968,
+      "spokenText": "Your-chen-ko one and a half"
+    },
+    "vt-yurchenko-round-off-entry": {
+      "file": "vt-yurchenko-round-off-entry.mp3",
+      "hash": "810b3678f4a889324689d83529e58f96a9727624dc62a762ab37c8865c41f5b1",
+      "bytes": 15696,
+      "spokenText": "Your-chen-ko round-off entry"
+    }
+  }
+}
