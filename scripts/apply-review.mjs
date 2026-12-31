@@ -41,13 +41,14 @@ export function applyReview(
         changes.push(k);
       }
     }
-    if (Array.isArray(edit.aliases)) {
-      const aliases = edit.aliases.filter(nonempty).map((a) => a.trim());
-      if (JSON.stringify(aliases) !== JSON.stringify(term.aliases)) {
-        term.aliases = aliases;
-        changes.push("aliases");
+    for (const key of ["aliases", "abbr"])
+      if (Array.isArray(edit[key])) {
+        const aliases = edit[key].filter(nonempty).map((a) => a.trim());
+        if (JSON.stringify(aliases) !== JSON.stringify(term[key])) {
+          term[key] = aliases;
+          changes.push(key);
+        }
       }
-    }
     if (
       ["verified", "draft"].includes(edit.reviewStatus) &&
       edit.reviewStatus !== term.reviewStatus
@@ -55,8 +56,8 @@ export function applyReview(
       term.reviewStatus = edit.reviewStatus;
       changes.push("reviewStatus=" + edit.reviewStatus);
     }
-    const c = edit.clip;
-    if (c) {
+    const clips = edit.clips ?? (edit.clip ? [edit.clip] : []);
+    for (const c of [...clips].reverse()) {
       if (!ID.test(c.videoId ?? ""))
         skipped.push({ id: term.id, reason: "invalid videoId" });
       else if (
@@ -82,6 +83,18 @@ export function applyReview(
   }
   validate(out);
   return { data: out, updated, skipped };
+}
+export async function resolveClips(result) {
+  for (const { id, changes } of result.updated) {
+    for (const field of changes.filter((key) => key.startsWith("clip="))) {
+      const videoId = field.slice(5);
+      const clip = result.data
+        .find((term) => term.id === id)
+        .clips.find((c) => c.videoId === videoId);
+      if (clip) Object.assign(clip, await verifyVideo(videoId));
+    }
+  }
+  validate(result.data);
 }
 export function summarize({ updated, skipped }) {
   const lines = [`${updated.length} term(s) updated`];
@@ -110,14 +123,7 @@ async function main(args) {
   const review = JSON.parse(body);
   const data = JSON.parse(readFileSync(DATA_URL, "utf8"));
   const result = applyReview(data, review);
-  // Resolve all submitted clips before touching the dictionary.
-  for (const { id, changes } of result.updated) {
-    if (!changes.some((field) => field.startsWith("clip="))) continue;
-    const clip = result.data.find((term) => term.id === id).clips[0];
-    Object.assign(clip, await verifyVideo(clip.videoId));
-    console.log(id, clip.channel, clip.title);
-  }
-  validate(result.data);
+  await resolveClips(result);
   if (result.updated.length)
     writeFileSync(
       DATA_URL,

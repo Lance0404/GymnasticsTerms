@@ -601,7 +601,7 @@ pre {
   }
   .sync-bar .row {
     display: grid;
-    grid-template-columns: 1fr 1fr auto;
+    grid-template-columns: 1fr 1fr;
     gap: 5px;
   }
   .sync-bar button {
@@ -627,4 +627,39 @@ pre {
   .sync-bar {
     position: static;
   }
+}
+dialog.relay {
+  margin: auto;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 24px;
+  width: min(92vw, 440px);
+  background: white;
+  color: inherit;
+  overflow-wrap: anywhere;
+}
+dialog.relay::backdrop {
+  background: rgb(10 24 49 / 55%);
+}
+.relay h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+.relay label,
+.relay p,
+.relay fieldset {
+  display: block;
+  margin: 14px 0;
+}
+.relay input:not([type="checkbox"]) {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin-top: 5px;
+}
+.relay button {
+  width: 100%;
+  justify-content: center;
 }

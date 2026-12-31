@@ -1,0 +1,112 @@
+name: Sync coach reviews
+on:
+  schedule:
+    - cron: '0 13 * * *' # 21:00 Asia/Taipei
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: sync-coach-reviews
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Inspect inbox
+        id: inbox
+        run: |
+          git fetch origin review-inbox:refs/remotes/origin/review-inbox
+          git worktree add --detach "$RUNNER_TEMP/inbox" origin/review-inbox
+          cd "$RUNNER_TEMP/inbox/review-inbox/pending"
+          if compgen -G '*.json' >/dev/null; then
+            echo 'pending=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'No pending coach submissions' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/setup-node@v5
+        if: steps.inbox.outputs.pending == 'true'
+        with:
+          node-version: 24
+          cache: npm
+      - name: Prepare batch
+        if: steps.inbox.outputs.pending == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          gh pr list --base main --state open --json number,headRefName,isCrossRepository,body \
+            --jq '[.[] | select(.isCrossRepository == false and (.headRefName | startswith("coach-review/batch-")))][0] // {}' > "$RUNNER_TEMP/pr.json"
+          branch=$(jq -r '.headRefName // empty' "$RUNNER_TEMP/pr.json")
+          if [[ -n "$branch" ]]; then
+            [[ "$branch" =~ ^coach-review/batch-[0-9]{4}-[0-9]{2}-[0-9]{2}(-[0-9]+)?$ ]]
+            # Only a dictionary change is allowed on a reusable batch branch.
+            git diff --exit-code --quiet "origin/main...origin/$branch" -- . ':!src/data/elements.json'
+            git switch -c "$branch" "origin/$branch"
+            git merge --no-edit origin/main
+          else
+            branch="coach-review/batch-$(TZ=Asia/Taipei date +%F)"
+            if git show-ref --verify --quiet "refs/remotes/origin/$branch"; then
+              branch="$branch-$GITHUB_RUN_ID"
+            fi
+            git switch -c "$branch"
+          fi
+          npm ci
+          node scripts/sync-review-inbox.mjs "$RUNNER_TEMP/inbox/review-inbox/pending" "$RUNNER_TEMP"
+          cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Validate batch
+        if: steps.inbox.outputs.pending == 'true'
+        run: |
+          npm run validate
+          npm run test
+          npm run build
+      - name: Publish review PR
+        if: steps.inbox.outputs.pending == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch=$(git branch --show-current)
+          git add src/data/elements.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Apply coach submissions for $branch"
+          fi
+          number=$(jq -r '.number // empty' "$RUNNER_TEMP/pr.json")
+          if [[ -z "$number" ]] && git diff --quiet origin/main HEAD; then
+            echo 'No difference from main. Inspect duplicate submissions in pending.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          footer='Ready for @Lance0404 review and merge acknowledgement.'
+          {
+            jq -r '.body // empty' "$RUNNER_TEMP/pr.json" | tr -d '\r' | sed '/^Ready for @Lance0404 review and merge acknowledgement\.$/d'
+            cat "$RUNNER_TEMP/summary.md"
+            printf '\n%s\n' "$footer"
+          } > "$RUNNER_TEMP/body.md"
+          git push origin "HEAD:refs/heads/$branch"
+          gh label create coach-review --color 147D64 --force
+          if [[ -n "$number" ]]; then
+            gh pr edit "$number" --body-file "$RUNNER_TEMP/body.md" --add-label coach-review --add-assignee Lance0404
+          else
+            gh pr create --head "$branch" --base main --title "Coach corrections · ${branch#coach-review/batch-}" \
+              --body-file "$RUNNER_TEMP/body.md" --label coach-review --assignee Lance0404
+          fi
+          gh pr view "$branch" --json url,number,state > "$RUNNER_TEMP/published.json"
+          jq -e '.state == "OPEN"' "$RUNNER_TEMP/published.json"
+          echo 'published=true' >> "$GITHUB_OUTPUT"
+        id: publish
+      - name: Archive only the reviewed snapshot
+        if: steps.publish.outputs.published == 'true'
+        run: |
+          cd "$RUNNER_TEMP/inbox"
+          while IFS= read -r file; do
+            git mv "review-inbox/pending/$file" "review-inbox/applied/$file"
+          done < <(jq -r '.files[]' "$RUNNER_TEMP/report.json")
+          git commit -m "Archive submissions for $(jq -r '.url' "$RUNNER_TEMP/published.json")"
+          # A coach may have submitted more files while tests ran.
+          git fetch origin review-inbox
+          git rebase FETCH_HEAD
+          git push origin HEAD:refs/heads/review-inbox

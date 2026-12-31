@@ -177,3 +177,11 @@ export function useEdits() {
   );
   return edits;
 }
+
+// Preserve changes made while a request was in flight.
+export function clearSubmitted(snapshot: Edits) {
+  edits = Object.fromEntries(
+    Object.entries(edits).filter(([id, edit]) => !same(edit, snapshot[id])),
+  );
+  commit();
+}

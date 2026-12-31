@@ -2,7 +2,7 @@
 
 [Open the live dictionary](https://lance0404.github.io/GymnasticsTerms/) · [Flashcards](https://lance0404.github.io/GymnasticsTerms/#/cards) · [Coach review](https://lance0404.github.io/GymnasticsTerms/#/coach)
 
-A mobile English vocabulary tutor for Taiwanese MAG and WAG athletes. The static site runs on GitHub Pages. It has no account system or backend.
+A mobile English vocabulary tutor for Taiwanese MAG and WAG athletes. The static site runs on GitHub Pages. Coaches can submit corrections through an optional Apps Script relay without a GitHub account.
 
 ## Learn at the gym
 
@@ -16,6 +16,12 @@ A mobile English vocabulary tutor for Taiwanese MAG and WAG athletes. The static
 
 1. 在「教練審詞」搜尋並展開詞條，修改中英文名稱、別名、發音與雙語備註。可直接貼上 YouTube 網址（例如含 `?t=25&end=40` 的分享連結），核對後點「確認通過」。
 2. 修改會自動保留在這個瀏覽器，並立即套用到詞庫與練習。點「分享給管理員」將完整訊息傳到 LINE 或 Teams，或點「下載審核檔」後把檔案傳給管理員。分享後仍保留本機修改，可逐筆或全部還原。請勿提供私人影片或學員個資。
+
+### 線上送審 / Automated coach reviews
+
+Follow the [relay setup guide](relay/google-apps-script/SETUP.md) to enable **送出審核 / Submit Corrections**. Until activation, use Share or Download. Use a nickname and public material only. The relay checks the PIN and writes submissions to `review-inbox/pending/` on the isolated `review-inbox` branch. Successful submissions clear local edits and leave a receipt on the device.
+
+At 21:00 Asia/Taipei daily (13:00 UTC), or via **Actions → Sync coach reviews → Run workflow**, automation applies submissions in filename order, verifies clips, validates, tests and builds. It opens or updates a `coach-review` PR for @Lance0404 and archives processed files in `review-inbox/applied/` after the PR is ready. Only merging the PR publishes corrections. Failed batches remain pending.
 
 ### Admin import
 

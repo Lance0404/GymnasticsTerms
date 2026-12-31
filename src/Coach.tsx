@@ -1,3 +1,4 @@
+import { Submit, History, EndpointSetting } from "./Submit";
 import { useState } from "react";
 import {
   Download,
@@ -185,6 +186,7 @@ export function Coach({ id }: { id?: string }) {
     [active, keep] = useState<string[]>([]),
     [q, setQ] = useState(""),
     [msg, notify] = useState(""),
+    [config, configure] = useState(0),
     [resetKey, refresh] = useState(0),
     [raw, showRaw] = useState(false),
     t = useText(),
@@ -255,8 +257,8 @@ export function Coach({ id }: { id?: string }) {
     <>
       <p>
         {t(
-          "點開詞條即可修改。變更會自動儲存在此裝置，整個網站都會立即更新。完成後按「分享給管理員」。",
-          "Edit any term and leave whenever you like. Changes save on this device and show across the site right away. When done, tap Share with Admin.",
+          "點開詞條即可修改。變更會自動儲存在此裝置，整個網站都會立即更新。完成後可送審、分享或下載。",
+          "Edit any term and leave whenever you like. Changes save on this device and show across the site right away. Submit, share or download when ready.",
         )}
       </p>
       <div className="panel sync-bar">
@@ -266,7 +268,15 @@ export function Coach({ id }: { id?: string }) {
             : t("尚無修改", "No edits yet")}
         </b>
         <div className="row">
-          <button className="primary" disabled={!count} onClick={share}>
+          <Submit
+            key={config}
+            count={count}
+            onSuccess={() => {
+              refresh((n) => n + 1);
+              notify("");
+            }}
+          />
+          <button disabled={!count} onClick={share}>
             <Share2 size={17} />
             分享給管理員 <small>Share with Admin</small>
           </button>
@@ -294,6 +304,7 @@ export function Coach({ id }: { id?: string }) {
         </div>
         {msg && <div role="status">{msg}</div>}
       </div>
+      <History />
       <div className="row">
         <div className="search coach-search">
           <Search size={18} />
@@ -337,6 +348,7 @@ export function Coach({ id }: { id?: string }) {
       ))}
       <details className="panel admin-tools">
         <summary>管理員進階工具 (Admin Only)</summary>
+        <EndpointSetting onChange={() => configure((n) => n + 1)} />
         <p>
           {t(
             "管理員：把審核檔放進專案後執行 npm run apply-review -- <檔案>，檢查差異、提交並推送。",
